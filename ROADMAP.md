@@ -90,6 +90,7 @@ already been explicitly deferred/rejected so nobody re-proposes it.
   supply photos/videos later. 2026-10-19: now a todo (see "## Content").
 
 ## Log
+- 2026-11-30: 🤖 Contact: added Kaggle (kaggle.com/alemartini2001); LinkedIn link switched to the custom URL linkedin.com/in/alessiomartini.
 - 2026-11-21: 🤖 ROADMAP translated to English (language rule: projects in English or bilingual EN/IT).
 - 2026-11-14: 🤖 ticked the visitors' feedback idea (already done with the site-notes widget; the rate limit in the Worker is still to verify); notes from the site brought into the ROADMAP; fix of the «Tutti i progetti» link of the Feedback widget towards `projects.html`
 - 2026-11-07: Extra Things I Did: removed the 6 links to Google Photos photos/videos and the friends' names (privacy); the links are saved outside the repo, in Dati-personali.
