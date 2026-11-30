@@ -703,7 +703,8 @@ const SITE = {
   contacts: [
     { label: "Email", value: "alemarti.2001@gmail.com", href: "mailto:alemarti.2001@gmail.com?subject=%5BWEBSITE%20CONTACT%5D", icon: "mail" },
     { label: "GitHub", value: "github.com/alessiomartini", href: "https://github.com/alessiomartini", icon: "github" },
-    { label: "LinkedIn", value: "linkedin.com/in/alessio-martini", href: "https://www.linkedin.com/in/alessio-martini-a329181b4/", icon: "linkedin" },
+    { label: "LinkedIn", value: "linkedin.com/in/alessiomartini", href: "https://www.linkedin.com/in/alessiomartini/", icon: "linkedin" },
+    { label: "Kaggle", value: "kaggle.com/alemartini2001", href: "https://www.kaggle.com/alemartini2001", icon: "code" },
     { label: "Stack Overflow", value: "stackoverflow.com/users/32032937/alessio", href: "https://stackoverflow.com/users/32032937/alessio", icon: "stackoverflow" },
     { label: "Goodreads", value: "goodreads.com/alessio-martini", href: "https://www.goodreads.com/user/show/183614865-alessio-martini", icon: "book" },
     { label: "SoloLearn", value: "sololearn.com/en/profile/8992711", href: "https://www.sololearn.com/en/profile/8992711", icon: "code" },
