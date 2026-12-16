@@ -90,6 +90,7 @@ already been explicitly deferred/rejected so nobody re-proposes it.
   supply photos/videos later. 2026-10-19: now a todo (see "## Content").
 
 ## Log
+- 2026-12-16: scheda lattice-ml-symmetries: tolto 'repository private', aggiunto il link al repo (pubblico dal 5/12)
 - 2026-12-16: tolta la scheda Markets from First Principles dai progetti (repo e sito privati dal 17/11, link morti) e i suoi screenshot
 - 2026-11-30: 🤖 Contact: added Kaggle (kaggle.com/alemartini2001); LinkedIn link switched to the custom URL linkedin.com/in/alessiomartini.
 - 2026-11-21: 🤖 ROADMAP translated to English (language rule: projects in English or bilingual EN/IT).
