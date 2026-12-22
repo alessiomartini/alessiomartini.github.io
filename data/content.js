@@ -605,11 +605,10 @@ const SITE = {
         },
         {
           name: "Projects Overview",
-          description: "My personal dashboard for all these projects: a progress ring and the open to-do list for each one, read automatically from every repo's ROADMAP.md, colour-coded by kind (websites, research, self-study, Android apps, school). It also works as an inbox for quick ideas from my phone, using GitHub itself as the database.",
+          description: "My personal dashboard for all these projects: a progress ring and the open to-do list for each one, read automatically from every repo's ROADMAP.md, colour-coded by kind (websites, research, self-study, Android apps, school). It also works as an inbox for quick ideas from my phone, using GitHub itself as the database. The site was switched off in December 2026.",
           type: "Website",
-          href: "https://alessiomartini.github.io/projects-overview/",
           repo: "https://github.com/alessiomartini/projects-overview",
-          status: "In progress",
+          status: "Outdated",
           screenshots: ["images/projects/projects-overview/1.png", "images/projects/projects-overview/2.png"],
         },
         {
