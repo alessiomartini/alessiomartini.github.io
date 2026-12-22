@@ -12,6 +12,9 @@ Single file for todos, ideas, decisions and diary, read by Projects Overview
 
 ## Content
 - [ ] Images and videos in the "Extra Things I Did" section (`media: []` in `data/content.js`): some from the old Google Sites site, the others from Google Photos (see idea `google-photos-cleanup` in projects-overview)
+- [ ] About page: update it with the new material, about general interests (note from the site, 2026-12-09)
+- [ ] Education: every course gets a link with the course description (Bicocca syllabi, UvA course catalogue) and its material (own notes or lecture notes, e.g. the Schuller ones) (note from the site, 2026-12-21)
+- [ ] Projects: separate the lecture notes from the other projects (note from the site, 2026-12-21)
 
 ## Ideas
 - [ ] Extra Things I Did: review the photos one by one and put back only those without compromising things and with the friends' consent (or a part with access only for Alessio)
@@ -90,6 +93,7 @@ already been explicitly deferred/rejected so nobody re-proposes it.
   supply photos/videos later. 2026-10-19: now a todo (see "## Content").
 
 ## Log
+- 2026-12-22: 🤖 3 notes from the site brought into the ROADMAP (About, Education, Projects)
 - 2026-12-16: scheda lattice-ml-symmetries: tolto 'repository private', aggiunto il link al repo (pubblico dal 5/12)
 - 2026-12-16: tolta la scheda Markets from First Principles dai progetti (repo e sito privati dal 17/11, link morti) e i suoi screenshot
 - 2026-11-30: 🤖 Contact: added Kaggle (kaggle.com/alemartini2001); LinkedIn link switched to the custom URL linkedin.com/in/alessiomartini.
