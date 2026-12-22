@@ -240,8 +240,8 @@ const SITE = {
           heading: "In progress",
           items: [
             { name: "Topics in Mathematics with Applications in Finance (MIT 18.642, Fall 2024)", courseHref: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/", professor: "Peter Kempthorne", professorHref: "https://math.mit.edu/directory/profile.html?pid=1521", place: "with Vasily Strela and Jake Xia, MIT OpenCourseWare", notesHref: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
-            { name: "Economics of Money and Banking", courseHref: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5", professor: "Perry Mehrling", professorHref: "https://sites.bu.edu/perry/", place: "Columbia University", notesHref: "https://github.com/alessiomartini/lecture-notes-economics-of-money-and-banking" },
-            { name: "Dynamical Systems (with Machine Learning)", courseHref: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt", professor: "Steve Brunton", professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en", place: "University of Washington", notesHref: "https://github.com/alessiomartini/lecture-notes-dynamical-systems-data" },
+            { name: "Economics of Money and Banking", courseHref: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5", professor: "Perry Mehrling", professorHref: "https://sites.bu.edu/perry/", place: "Columbia University", notesHref: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
+            { name: "Dynamical Systems (with Machine Learning)", courseHref: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt", professor: "Steve Brunton", professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en", place: "University of Washington", notesHref: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
             { name: "Modelling Financial Markets: an Introduction to Econophysics", courseHref: "https://www.econophysix.com/resources", professor: "Michael Benzaquen", professorHref: "https://www.econophysix.com/michaelbenzaquen", place: "École Polytechnique", notesHref: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen", notesLabel: "my tutorial notebooks" },
           ],
         },
@@ -409,7 +409,7 @@ const SITE = {
         {
           name: "Data-Driven Dynamical Systems: Lecture Notes",
           description: "LaTeX study notes of Steve Brunton's video course on dynamical systems and machine learning, with every point linked to the second of the video where it is said and the Matlab demos rewritten in Python.",
-          repo: "https://github.com/alessiomartini/lecture-notes-dynamical-systems-data",
+          repo: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data",
           pdf: "pdfs/lecture-notes-dynamical-systems-data.pdf",
           type: "Notes",
           status: "In progress",
@@ -428,7 +428,7 @@ const SITE = {
           name: "Economics of Money and Banking: Lecture Notes",
           description: "LaTeX study notes of Perry Mehrling's Columbia course, one chapter per lecture across 22 lectures, with links to the exact moment in each video.",
           type: "Notes",
-          repo: "https://github.com/alessiomartini/lecture-notes-economics-of-money-and-banking",
+          repo: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking",
           pdf: "pdfs/lecture-notes-economics-of-money-and-banking.pdf",
           status: "In progress",
           screenshots: ["images/projects/lecture-notes-economics-of-money-and-banking/1.jpg", "images/projects/lecture-notes-economics-of-money-and-banking/2.jpg", "images/projects/lecture-notes-economics-of-money-and-banking/3.jpg"],
