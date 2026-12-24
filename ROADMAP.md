@@ -93,6 +93,7 @@ already been explicitly deferred/rejected so nobody re-proposes it.
   supply photos/videos later. 2026-10-19: now a todo (see "## Content").
 
 ## Log
+- 2026-12-24: note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-12-22: 🤖 CLAUDE.md rewritten as short bullet rules, one per line
 - 2026-12-22: 🤖 3 notes from the site brought into the ROADMAP (About, Education, Projects)
 - 2026-12-16: scheda lattice-ml-symmetries: tolto 'repository private', aggiunto il link al repo (pubblico dal 5/12)
