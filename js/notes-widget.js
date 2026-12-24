@@ -16,7 +16,7 @@
   'use strict';
   if (window.SiteNotes && window.SiteNotes.version) return;
 
-  var VERSION = '2.0.0';
+  var VERSION = '2.1.0';
   var BASE = 'https://site-notes.alemarti-2001.workers.dev/';
   var MAX_TEXT = 2000, MAX_KEPT = 100, LOCK_MS = 15000;
 
@@ -127,9 +127,9 @@
     'html[data-theme=dark] .sn-w{--sn-bg:#1e1e1e;--sn-fg:#eee;--sn-mut:#aaa;--sn-bd:#777;--sn-ok:#5fd18a;--sn-warn:#ffb454;--sn-btn:#333}' +
     'html[data-theme=light] .sn-w{--sn-bg:#fff;--sn-fg:#222;--sn-mut:#666;--sn-bd:#888;--sn-ok:#1b7a3d;--sn-warn:#b25e00;--sn-btn:#f2f2f2}' +
     '.sn-w,.sn-w *{box-sizing:border-box}.sn-w a{text-decoration:none;color:inherit;font-weight:700}' +
-    '.sn-b{display:flex;align-items:center;justify-content:flex-end;gap:8px}.sn-k{font-size:12px;color:var(--sn-mut);background:var(--sn-bg);border:1px solid var(--sn-bd);border-radius:999px;padding:4px 10px;white-space:nowrap;opacity:.85}.sn-k a:hover{color:var(--sn-fg);text-decoration:underline}.sn-f{margin-top:10px;font-size:12px;color:var(--sn-mut)}.sn-f a:hover{color:var(--sn-fg);text-decoration:underline}@media(max-width:480px){.sn-k{display:none}}' +
-    '.sn-t{display:block;margin-left:auto;border:1px solid var(--sn-bd);border-radius:999px;background:var(--sn-bg);color:var(--sn-fg);padding:8px 14px;font:inherit;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}' +
-    '.sn-p{position:absolute;right:0;bottom:46px;width:min(360px,calc(100vw - 28px));max-height:min(75vh,560px);overflow:auto;background:var(--sn-bg);color:var(--sn-fg);border:1px solid var(--sn-bd);border-radius:10px;padding:12px;box-shadow:0 4px 16px rgba(0,0,0,.3)}' +
+    '.sn-f{margin-top:10px;font-size:12px;color:var(--sn-mut)}.sn-f a:hover{color:var(--sn-fg);text-decoration:underline}' +
+    '.sn-t{display:block;margin-left:auto;border:1px solid var(--sn-bd);border-radius:999px;background:var(--sn-bg);color:var(--sn-fg);padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.2)}' +
+    '.sn-p{position:absolute;right:0;bottom:42px;width:min(360px,calc(100vw - 28px));max-height:min(75vh,560px);overflow:auto;background:var(--sn-bg);color:var(--sn-fg);border:1px solid var(--sn-bd);border-radius:10px;padding:12px;box-shadow:0 4px 16px rgba(0,0,0,.3)}' +
     '.sn-p[hidden]{display:none}.sn-p label{display:block;margin-bottom:6px;font-weight:600}' +
     '.sn-p textarea{display:block;width:100%;font:inherit;font-size:16px;color:var(--sn-fg);background:var(--sn-bg);border:1px solid var(--sn-bd);border-radius:6px;padding:6px;resize:vertical}' +
     '.sn-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}' +
@@ -203,8 +203,7 @@
     var hd = el('div', 'sn-h', T.list); listEl = el('ul', 'sn-l');
     [lab, text, h, row, hd, listEl].forEach(function (c) { panel.appendChild(c); });
     if (LINKS.length) panel.appendChild(links('sn-f'));
-    var bar = el('div', 'sn-b'); if (LINKS.length) bar.appendChild(links('sn-k')); bar.appendChild(toggle);
-    root.appendChild(panel); root.appendChild(bar); document.body.appendChild(root);
+    root.appendChild(panel); root.appendChild(toggle); document.body.appendChild(root);
     toggle.addEventListener('click', function () { setOpen(panel.hidden); });
     send.addEventListener('click', submit);
     text.addEventListener('keydown', function (e) { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) submit(); });
