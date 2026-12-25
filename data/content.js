@@ -514,8 +514,7 @@ const SITE = {
     researchHeading: "Interests",
     research: [
       "<p>My curiosity goes in several directions, and these are the ones I keep coming back to:</p>",
-      "<ul><li>Theoretical and mathematical physics: symmetries, geometry and topology;</li><li>Complex systems: how tools from statistical physics and dynamical systems can describe collective phenomena, in societies as well as in matter;</li><li>Machine learning, and what it can learn from physics and for physics;</li><li>Mathematical finance, money and banking, and econophysics, which I study on my own;</li><li>Making things: websites and small apps, maps and data, and repairs and builds of all sorts;</li><li>Music and sport, from the piano and singing to gymnastics.</li></ul>",
-      "<p>What ties them together is the wish to understand how things work from their structure, and to turn that understanding into something concrete: a set of lecture notes, a simulation, a website.</p>",
+      "<ul><li>Theoretical and mathematical physics: symmetries, geometry and topology;</li><li>Complex systems: how tools from statistical physics and dynamical systems can describe collective phenomena, in societies as well as in matter;</li><li>Machine learning and its meeting points with physics;</li><li>Mathematical finance, money and banking, and econophysics, which I study on my own;</li><li>Making things: websites and small apps, maps and data, and repairs and builds of all sorts;</li><li>Music and sport, from the piano and singing to gymnastics.</li></ul>",
     ],
   },
 
