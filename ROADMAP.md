@@ -13,8 +13,11 @@ Single file for todos, ideas, decisions and diary, read by Projects Overview
 ## Content
 - [ ] Images and videos in the "Extra Things I Did" section (`media: []` in `data/content.js`): some from the old Google Sites site, the others from Google Photos (see idea `google-photos-cleanup` in projects-overview)
 - [ ] About page: update it with the new material, about general interests (note from the site, 2026-12-09)
-- [ ] Education: every course gets a link with the course description (Bicocca syllabi, UvA course catalogue) and its material (own notes or lecture notes, e.g. the Schuller ones) (note from the site, 2026-12-21)
-- [ ] Projects: separate the lecture notes from the other projects (note from the site, 2026-12-21)
+- [x] Education: every course gets a link with the course description (Bicocca syllabi, UvA course catalogue) and its material (own notes or lecture notes, e.g. the Schuller ones) (note from the site, 2026-12-21): done for all the courses with a verifiable official page or public material; course pages in `SITE.courses`
+- [x] Projects: separate the lecture notes from the other projects (note from the site, 2026-12-21): category with `separate: true`, listed under its own heading
+- [ ] Courses still without a page (no official page found): Asymptotic symmetries (Prahar), higher form symmetries (Iqbal), Quantum Mechanics in the everyday world (van Wezel), General Relativity (Schuller, Wien), Fisica Teorica 1 (Zaffaroni), Introduction to Cryptography (Previtali), the four high school courses
+- [ ] Courses with a page or notes but no official course page: Geometrical Anatomy (only my notes), Deep Learning with PyTorch (only my notebooks)
+- [ ] To confirm: should "General Relativity" (Schuller) link the Gravity and Light notes (2015 winter school)? Should Laboratory of Computer Science link `bsc-intro-to-c-programming` (it contains the lecturer's slides)?
 
 ## Ideas
 - [ ] Extra Things I Did: review the photos one by one and put back only those without compromising things and with the friends' consent (or a part with access only for Alessio)
@@ -93,6 +96,7 @@ already been explicitly deferred/rejected so nobody re-proposes it.
   supply photos/videos later. 2026-10-19: now a todo (see "## Content").
 
 ## Log
+- 2026-12-25: 🤖 Education: course pages with official description and public material; Projects: lecture notes listed separately; fixed the dead D-IEP workshop link
 - 2026-12-24: note widget 2.1: only the Feedback button stays on the page, the links to the personal site are inside its panel
 - 2026-12-22: 🤖 CLAUDE.md rewritten as short bullet rules, one per line
 - 2026-12-22: 🤖 3 notes from the site brought into the ROADMAP (About, Education, Projects)

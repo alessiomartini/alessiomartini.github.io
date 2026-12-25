@@ -387,7 +387,7 @@ const SITE = {
       professor: "Organised by the Dutch Institute for Emergent Phenomena",
       meta: "Workshop · Amsterdam · September 2026",
       links: [
-        { label: "Workshop page", href: "https://www.d-iep.org/workshopemergentneurosystems" },
+        { label: "Workshop page", href: "https://d-iep.org/event/workshopemergentneurosystems" },
       ],
       sections: [{ heading: "About the course", body: "<p>A one-day workshop looking for a common theoretical language for emergent computation in neural and behavioural systems, and for new interdisciplinary research directions.</p>" }],
     },
