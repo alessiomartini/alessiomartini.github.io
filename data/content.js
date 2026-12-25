@@ -516,15 +516,14 @@ const SITE = {
   bio: {
     intro: [
       "<p>Hello! My name is Alessio Martini. I hold a Master&rsquo;s degree in Theoretical Physics from the University of Amsterdam (ITFA, June 2026), after completing my Bachelor&rsquo;s degree in Physics at the University of Milano-Bicocca.</p>",
-      "<p>My academic path has been shaped by a strong interest in geometric and structural approaches to physics. During my Bachelor&rsquo;s and Master&rsquo;s I focused on quantum field theory, string theory, differential geometry, and topology in physics, culminating in a Master&rsquo;s thesis on generalized symmetries and modern symmetry structures in quantum field theory and gravity. This training has given me a rigorous background in abstract modelling, mathematical methods, and conceptual aspects of quantum theory.</p>",
-      "<p>In parallel, I have always been deeply interested in social and political questions: how collective behaviour emerges, how institutions shape individual choices, and how crises and inequalities propagate through societies. Over time, this has led me to look for ways to connect my theoretical and computational skills with the quantitative study of social phenomena.</p>",
+      "<p>My academic path has been shaped by a strong interest in geometric and structural approaches to physics. During my Bachelor&rsquo;s and Master&rsquo;s I focused on quantum field theory, string theory, differential geometry, and topology in physics, culminating in a Master&rsquo;s thesis on generalized symmetries and modern symmetry structures in quantum field theory and gravity. Along the way I was also a teaching assistant for Quantum Field Theory and Electrodynamics.</p>",
+      "<p>In parallel, I have always been deeply interested in social and political questions: how collective behaviour emerges, how institutions shape individual choices, and how crises and inequalities propagate through societies.</p>",
     ],
-    researchHeading: "Research Interests",
+    researchHeading: "Interests",
     research: [
-      "<p>My main interest is now in socio-physics and the quantitative modelling of complex social systems. I am particularly drawn to questions such as:</p>",
-      "<ul><li>How attitudes, beliefs, and perceptions spread on social and institutional networks;</li><li>How feedback between individual behaviour and social structure can generate tipping dynamics and phase transitions in collective outcomes;</li><li>How tools from statistical physics, dynamical systems, and information theory can be adapted to study phenomena like distrust, polarization, cooperation, and governance under stress.</li></ul>",
-      "<p>I am interested in building and analysing models that remain structurally grounded&mdash;using geometric, field-theoretic, and complex-systems perspectives&mdash;while being empirically informed and relevant to real-world social and political issues.</p>",
-      "<p>More broadly, I see my work as an attempt to bridge rigorous theoretical physics with socially oriented research, contributing quantitative tools and structural insight to the understanding of contemporary social challenges.</p>",
+      "<p>My curiosity goes in several directions, and these are the ones I keep coming back to:</p>",
+      "<ul><li>Theoretical and mathematical physics: symmetries, geometry and topology;</li><li>Complex systems: how tools from statistical physics and dynamical systems can describe collective phenomena, in societies as well as in matter;</li><li>Machine learning, and what it can learn from physics and for physics;</li><li>Mathematical finance, money and banking, and econophysics, which I study on my own;</li><li>Making things: websites and small apps, maps and data, and repairs and builds of all sorts;</li><li>Music and sport, from the piano and singing to gymnastics.</li></ul>",
+      "<p>What ties them together is the wish to understand how things work from their structure, and to turn that understanding into something concrete: a set of lecture notes, a simulation, a website.</p>",
     ],
   },
 
