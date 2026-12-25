@@ -299,6 +299,109 @@ const SITE = {
       ],
       sections: [{ heading: "About the course", body: "<p>A short intensive course on the language of categories and modules. Mastermath recommends it as background for other master's courses, among them Algebraic Topology.</p>" }],
     },
+    "mit-18642-math-finance": {
+      title: "Topics in Mathematics with Applications in Finance",
+      professor: "<a class=\"text-link\" href=\"https://math.mit.edu/directory/profile.html?pid=1521\" target=\"_blank\" rel=\"noopener noreferrer\">Peter Kempthorne</a>, Vasily Strela, Jake Xia",
+      meta: "MIT 18.642 · MIT OpenCourseWare · Fall 2024",
+      links: [
+        { label: "MIT OpenCourseWare", href: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>An undergraduate MIT course on the mathematics used in the financial industry, combining lectures on the mathematical tools with applications presented by practitioners, problem sets and projects.</p>" }],
+    },
+    "money-and-banking": {
+      title: "Economics of Money and Banking",
+      professor: "Perry Mehrling",
+      professorHref: "https://sites.bu.edu/perry/",
+      meta: "Columbia University",
+      links: [
+        { label: "Video lectures (YouTube)", href: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>How modern money works, where the current system came from and where it seems to be going. The course reads the financial system through the balance sheets and daily settlement constraints of banks, dealers and central banks.</p>" }],
+    },
+    "dynamical-systems-machine-learning": {
+      title: "Dynamical Systems (with Machine Learning)",
+      professor: "Steve Brunton",
+      professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en",
+      meta: "University of Washington",
+      links: [
+        { label: "Video lectures (YouTube)", href: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>How to model complex systems starting from data: a video series on dynamical systems and on the machine learning methods that are improving our ability to discover and analyse their models.</p>" }],
+    },
+    "econophysics": {
+      title: "Modelling Financial Markets: an Introduction to Econophysics",
+      professor: "Michael Benzaquen",
+      professorHref: "https://www.econophysix.com/michaelbenzaquen",
+      meta: "École Polytechnique",
+      links: [
+        { label: "Course materials (Econophysics Lab)", href: "https://www.econophysix.com/resources" },
+        { label: "My tutorial notebooks", href: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>An introduction to financial markets from the point of view of statistical physics and complex systems, taught by the Econophysics Lab with lecture material and tutorial sessions.</p>" }],
+    },
+    "deep-learning-pytorch": {
+      title: "Deep Learning with PyTorch",
+      professor: "Cristiano De Nobili",
+      professorHref: "https://denocris.com",
+      meta: "Independent study",
+      links: [
+        { label: "My notebooks", href: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Deep learning in practice with the PyTorch library. I keep the notebooks I work through in a public repository.</p>" }],
+    },
+    "hands-on-machine-learning": {
+      title: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
+      professor: "Aurélien Géron",
+      meta: "Book, chapters 1–2",
+      links: [
+        { label: "The book's notebooks", href: "https://github.com/ageron/handson-ml3" },
+        { label: "My notebooks", href: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A practical route into machine learning and deep learning in Python, built around worked notebooks. I have studied the first two chapters, on the landscape of machine learning and on an end-to-end project.</p>" }],
+    },
+    "information-theory-witten": {
+      title: "A Mini-Introduction to Information Theory",
+      professor: "Edward Witten",
+      professorHref: "https://inspirehep.net/authors/983328",
+      meta: "Reading · arXiv:1805.11965",
+      links: [
+        { label: "Paper on arXiv", href: "https://arxiv.org/abs/1805.11965" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A very short introduction to classical and quantum information theory: Shannon and von Neumann entropy, relative and conditional entropy, mutual information, and a few more detailed topics in the quantum case.</p>" }],
+    },
+    "statistical-physics-neural-networks": {
+      title: "Introduction to advanced statistical physics for neural networks",
+      professor: "Tuan Pham",
+      professorHref: "https://scholar.google.com/citations?user=LKzkz-kAAAAJ&hl=en",
+      meta: "Adv. Topics in Theoretical Physics — DRSTP · Autumn 2026",
+      links: [
+        { label: "DRSTP course page", href: "https://www.drstp.nl/events/advanced-topics-in-theoretical-physics-autumn-2026/" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Tools for the collective behaviour and thermodynamics of large systems of interacting neurons: dynamical mean-field theory for non-reciprocal networks, the interplay of plasticity and entropy production, message passing on sparse networks, and replica and field-theory methods for the Hopfield model.</p>" }],
+    },
+    "emergent-neurosystems-workshop": {
+      title: "Emergent Computations in Neural and Behavioural Systems",
+      professor: "Organised by the Dutch Institute for Emergent Phenomena",
+      meta: "Workshop · Amsterdam · September 2026",
+      links: [
+        { label: "Workshop page", href: "https://www.d-iep.org/workshopemergentneurosystems" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A one-day workshop looking for a common theoretical language for emergent computation in neural and behavioural systems, and for new interdisciplinary research directions.</p>" }],
+    },
+    "generalised-symmetries-jena": {
+      title: "Generalised Symmetries in QFT and Gravity",
+      professor: "Nabil Iqbal",
+      professorHref: "https://www.nabiliqbal.com/",
+      meta: "TPI School on QFT and Holography · Jena · February 2024",
+      links: [
+        { label: "School page", href: "https://indico.tpi.uni-jena.de/event/328/" },
+        { label: "Lecture notes by the lecturer (arXiv)", href: "https://arxiv.org/abs/2407.20815" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Lectures at a school on entanglement and symmetries, giving an elementary introduction to generalized global symmetries: higher-form symmetries and their use in gauge theories, statistical mechanics, anomalies and magnetohydrodynamics.</p>" }],
+    },
   },
 
   bio: {
@@ -341,10 +444,10 @@ const SITE = {
         {
           heading: "In progress",
           items: [
-            { name: "Topics in Mathematics with Applications in Finance (MIT 18.642, Fall 2024)", courseHref: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/", professor: "Peter Kempthorne", professorHref: "https://math.mit.edu/directory/profile.html?pid=1521", place: "with Vasily Strela and Jake Xia, MIT OpenCourseWare", notesHref: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
-            { name: "Economics of Money and Banking", courseHref: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5", professor: "Perry Mehrling", professorHref: "https://sites.bu.edu/perry/", place: "Columbia University", notesHref: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
-            { name: "Dynamical Systems (with Machine Learning)", courseHref: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt", professor: "Steve Brunton", professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en", place: "University of Washington", notesHref: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
-            { name: "Modelling Financial Markets: an Introduction to Econophysics", courseHref: "https://www.econophysix.com/resources", professor: "Michael Benzaquen", professorHref: "https://www.econophysix.com/michaelbenzaquen", place: "École Polytechnique", notesHref: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen", notesLabel: "my tutorial notebooks" },
+            { name: "Topics in Mathematics with Applications in Finance (MIT 18.642, Fall 2024)", courseHref: "course.html?id=mit-18642-math-finance", professor: "Peter Kempthorne", professorHref: "https://math.mit.edu/directory/profile.html?pid=1521", place: "with Vasily Strela and Jake Xia, MIT OpenCourseWare", notesHref: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
+            { name: "Economics of Money and Banking", courseHref: "course.html?id=money-and-banking", professor: "Perry Mehrling", professorHref: "https://sites.bu.edu/perry/", place: "Columbia University", notesHref: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
+            { name: "Dynamical Systems (with Machine Learning)", courseHref: "course.html?id=dynamical-systems-machine-learning", professor: "Steve Brunton", professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en", place: "University of Washington", notesHref: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
+            { name: "Modelling Financial Markets: an Introduction to Econophysics", courseHref: "course.html?id=econophysics", professor: "Michael Benzaquen", professorHref: "https://www.econophysix.com/michaelbenzaquen", place: "École Polytechnique", notesHref: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen", notesLabel: "my tutorial notebooks" },
           ],
         },
         {
@@ -352,9 +455,9 @@ const SITE = {
           // courses actually being followed.
           heading: "Just started",
           items: [
-            { name: "Deep Learning with PyTorch", professor: "Cristiano De Nobili", professorHref: "https://denocris.com", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
-            { name: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (book, ch. 1–2)", courseHref: "https://github.com/ageron/handson-ml3", professor: "Aurélien Géron", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
-            { name: "A Mini-Introduction to Information Theory (reading)", courseHref: "https://arxiv.org/abs/1805.11965", professor: "Edward Witten", professorHref: "https://inspirehep.net/authors/983328" },
+            { name: "Deep Learning with PyTorch", courseHref: "course.html?id=deep-learning-pytorch", professor: "Cristiano De Nobili", professorHref: "https://denocris.com", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
+            { name: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (book, ch. 1–2)", courseHref: "course.html?id=hands-on-machine-learning", professor: "Aurélien Géron", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
+            { name: "A Mini-Introduction to Information Theory (reading)", courseHref: "course.html?id=information-theory-witten", professor: "Edward Witten", professorHref: "https://inspirehep.net/authors/983328" },
           ],
         },
       ],
@@ -373,8 +476,8 @@ const SITE = {
         {
           heading: "Since graduating (2026–)",
           items: [
-            { name: "Introduction to advanced statistical physics for neural networks", courseHref: "https://www.drstp.nl/events/advanced-topics-in-theoretical-physics-autumn-2026/", professor: "Tuan Pham", professorHref: "https://scholar.google.com/citations?user=LKzkz-kAAAAJ&hl=en", place: "DRSTP" },
-            { name: "Emergent NeuroSystems (Workshop)", courseHref: "https://www.d-iep.org/workshopemergentneurosystems", place: "D-IEP" },
+            { name: "Introduction to advanced statistical physics for neural networks", courseHref: "course.html?id=statistical-physics-neural-networks", professor: "Tuan Pham", professorHref: "https://scholar.google.com/citations?user=LKzkz-kAAAAJ&hl=en", place: "DRSTP" },
+            { name: "Emergent NeuroSystems (Workshop)", courseHref: "course.html?id=emergent-neurosystems-workshop", place: "D-IEP" },
           ],
         },
         {
@@ -383,7 +486,7 @@ const SITE = {
             { name: "Asymptotic symmetries, Soft Theorems, and Memory Effects: The Infrared Triangle", professor: "Mitra Prahar", professorHref: "https://scholar.google.com/citations?user=_4w2bqcAAAAJ&hl=en", place: "University of Amsterdam" },
             { name: "Introduction to higher form symmetries and their applications", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "University of Amsterdam" },
             { name: "Quantum Mechanics in the everyday world", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "University of Amsterdam" },
-            { name: "Generalised Symmetries in QFT and Gravity", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "Jena TPI School on QFT & Holography" },
+            { name: "Generalised Symmetries in QFT and Gravity", courseHref: "course.html?id=generalised-symmetries-jena", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "Jena TPI School on QFT & Holography" },
             { name: "Exploring artificial intelligence for (quantum) physics", courseHref: "course.html?id=exploring-ai-for-q-physics", professor: "Evert van Nieuwenburg", professorHref: "https://www.linkedin.com/in/evert-van-nieuwenburg/", place: "DRSTP" },
             { name: "Topological Order and Quantum Information", courseHref: "course.html?id=topological-order-and-quantum-information", professor: "Kareljan Schoutens", professorHref: "https://www.linkedin.com/in/kareljan-schoutens-39b30849/", place: "DRSTP" },
             { name: "Lattice Gauge Theory", courseHref: "course.html?id=lattice-gauge-theory", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "DRSTP" },
