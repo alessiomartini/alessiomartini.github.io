@@ -16,8 +16,8 @@ Single file for todos, ideas, decisions and diary, read by Projects Overview
 - [x] Education: every course gets a link with the course description (Bicocca syllabi, UvA course catalogue) and its material (own notes or lecture notes, e.g. the Schuller ones) (note from the site, 2026-12-21): done for all the courses with a verifiable official page or public material; course pages in `SITE.courses`
 - [x] Projects: separate the lecture notes from the other projects (note from the site, 2026-12-21): category with `separate: true`, listed under its own heading
 - [ ] Courses still without a page (no official page found): Asymptotic symmetries (Prahar), higher form symmetries (Iqbal), Quantum Mechanics in the everyday world (van Wezel), General Relativity (Schuller, Wien), Fisica Teorica 1 (Zaffaroni), Introduction to Cryptography (Previtali), the four high school courses
-- [ ] Courses with a page or notes but no official course page: Geometrical Anatomy (only my notes), Deep Learning with PyTorch (only my notebooks)
-- [ ] To confirm: should "General Relativity" (Schuller) link the Gravity and Light notes (2015 winter school)? Should Laboratory of Computer Science link `bsc-intro-to-c-programming` (it contains the lecturer's slides)?
+- [ ] No official course page: Deep Learning with PyTorch (only my notebooks in the list); Witten's information theory is a paper and links straight to arXiv
+- [ ] To confirm: should "General Relativity" (Schuller) link the Gravity and Light notes (2015 winter school)? Should Laboratory of Computer Science link `bsc-intro-to-c-programming` (it contains the lecturer's slides) and Physics Laboratory 1 link `bsc-physics-lab-1-mechanics-and-waves` (its README lists exam papers)? The Bachelor group says 2021–2024 but first-year material is dated 2020/21.
 
 ## Ideas
 - [ ] Extra Things I Did: review the photos one by one and put back only those without compromising things and with the friends' consent (or a part with access only for Alessio)

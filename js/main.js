@@ -107,10 +107,12 @@
     // One list for everything, plus one headed list per category marked `separate`.
     const main = [];
     categories.filter((c) => !c.separate).forEach((c) => main.push(...c.items));
-    appendProjectList(container, main, clicks);
+    const addGroup = () => container.appendChild(el("div", "project-group"));
+    appendProjectList(addGroup(), main, clicks);
     categories.filter((c) => c.separate).forEach((c) => {
-      container.appendChild(el("h2", "project-category", c.category));
-      appendProjectList(container, c.items.slice(), clicks);
+      const group = addGroup();
+      group.appendChild(el("h3", "project-category", c.category));
+      appendProjectList(group, c.items.slice(), clicks);
     });
   }
 
