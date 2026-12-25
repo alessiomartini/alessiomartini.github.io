@@ -388,7 +388,7 @@ const SITE = {
 
   projects: [
     {
-      category: "Academic: Theses & Lecture Notes",
+      category: "Academic: Theses & Coursework",
       items: [
         {
           name: "MSc Thesis: Continuous Non-Invertible Symmetries",
@@ -406,6 +406,30 @@ const SITE = {
           pdf: "pdfs/Tesi_Martini_867624_v3.pdf",
           screenshots: ["images/projects/bsc-thesis-scale-anomaly-in-qm/1.jpg", "images/projects/bsc-thesis-scale-anomaly-in-qm/2.jpg", "images/projects/bsc-thesis-scale-anomaly-in-qm/3.jpg"],
         },
+        {
+          name: "Econophysics: Tutorial Notebooks",
+          description: "Worked solutions, in Python notebooks, to the tutorial exercises of Michael Benzaquen's course Modelling Financial Markets (École Polytechnique).",
+          repo: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen",
+          type: "Notes",
+        },
+        {
+          name: "Machine & Deep Learning: Notebooks",
+          description: "Study log of notebooks from three courses (Géron's book, PyTorch, deep learning), from running the textbook code to implementing the layers myself.",
+          repo: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning",
+          type: "Notes",
+        },
+        {
+          name: "Course Exercises & Coursework",
+          description: "Exercises, lab write-ups and homework from the Bachelor's and Master's courses, one repository each: <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-computational-physics-exercises\" target=\"_blank\" rel=\"noopener noreferrer\">Computational Physics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-1-mechanics-and-waves\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 1</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-hydrodynamics-homework\" target=\"_blank\" rel=\"noopener noreferrer\">Hydrodynamics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-non-equilibrium-statistical-mechanics\" target=\"_blank\" rel=\"noopener noreferrer\">Non-Equilibrium Statistical Mechanics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 2</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-intro-to-c-programming\" target=\"_blank\" rel=\"noopener noreferrer\">Introduction to C</a> and a <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-liquid-fragmentation-report\" target=\"_blank\" rel=\"noopener noreferrer\">short report on liquid fragmentation</a>.",
+          type: "Notes",
+        },
+      ],
+    },
+    {
+      category: "Lecture Notes",
+      // Listed apart from the other projects, under its own heading.
+      separate: true,
+      items: [
         {
           name: "Data-Driven Dynamical Systems: Lecture Notes",
           description: "LaTeX study notes of Steve Brunton's video course on dynamical systems and machine learning, with every point linked to the second of the video where it is said and the Matlab demos rewritten in Python.",
@@ -432,23 +456,6 @@ const SITE = {
           pdf: "pdfs/lecture-notes-economics-of-money-and-banking.pdf",
           status: "In progress",
           screenshots: ["images/projects/lecture-notes-economics-of-money-and-banking/1.jpg", "images/projects/lecture-notes-economics-of-money-and-banking/2.jpg", "images/projects/lecture-notes-economics-of-money-and-banking/3.jpg"],
-        },
-        {
-          name: "Econophysics: Tutorial Notebooks",
-          description: "Worked solutions, in Python notebooks, to the tutorial exercises of Michael Benzaquen's course Modelling Financial Markets (École Polytechnique).",
-          repo: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen",
-          type: "Notes",
-        },
-        {
-          name: "Machine & Deep Learning: Notebooks",
-          description: "Study log of notebooks from three courses (Géron's book, PyTorch, deep learning), from running the textbook code to implementing the layers myself.",
-          repo: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning",
-          type: "Notes",
-        },
-        {
-          name: "Course Exercises & Coursework",
-          description: "Exercises, lab write-ups and homework from the Bachelor's and Master's courses, one repository each: <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-computational-physics-exercises\" target=\"_blank\" rel=\"noopener noreferrer\">Computational Physics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-1-mechanics-and-waves\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 1</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-hydrodynamics-homework\" target=\"_blank\" rel=\"noopener noreferrer\">Hydrodynamics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-non-equilibrium-statistical-mechanics\" target=\"_blank\" rel=\"noopener noreferrer\">Non-Equilibrium Statistical Mechanics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 2</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-intro-to-c-programming\" target=\"_blank\" rel=\"noopener noreferrer\">Introduction to C</a> and a <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-liquid-fragmentation-report\" target=\"_blank\" rel=\"noopener noreferrer\">short report on liquid fragmentation</a>.",
-          type: "Notes",
         },
       ],
     },
