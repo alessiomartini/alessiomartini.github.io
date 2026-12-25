@@ -131,7 +131,7 @@ const SITE = {
       professor: "Claudia Riccardi",
       professorHref: "https://scholar.google.com/citations?user=GJCUZC0AAAAJ&hl=en",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=32534#en" }, { label: "My lab data and reports", href: "https://github.com/alessiomartini/bsc-physics-lab-1-mechanics-and-waves" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=32534#en" }],
       sections: [
         {
           heading: "Aims",
@@ -307,7 +307,7 @@ const SITE = {
         { label: "MIT OpenCourseWare", href: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/" },
         { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
       ],
-      sections: [{ heading: "About the course", body: "<p>An undergraduate MIT course on the mathematics used in the financial industry, combining lectures on the mathematical tools with applications presented by practitioners, problem sets and projects.</p>" }],
+      sections: [{ heading: "About the course", body: "<p>An MIT course on the mathematical techniques used in the financial industry: linear algebra, probability, statistics, stochastic processes and numerical methods. Lectures by mathematicians alternate with lectures by industry professionals on the applications.</p>" }],
     },
     "money-and-banking": {
       title: "Economics of Money and Banking",
@@ -318,7 +318,7 @@ const SITE = {
         { label: "Video lectures (YouTube)", href: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5" },
         { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
       ],
-      sections: [{ heading: "About the course", body: "<p>How modern money works, where the current system came from and where it seems to be going. The course reads the financial system through the balance sheets and daily settlement constraints of banks, dealers and central banks.</p>" }],
+      sections: [{ heading: "About the course", body: "<p>Perry Mehrling's course on the monetary system: the mechanics of money today, how the present arrangement developed and the direction it is taking.</p>" }],
     },
     "dynamical-systems-machine-learning": {
       title: "Dynamical Systems (with Machine Learning)",
@@ -329,7 +329,7 @@ const SITE = {
         { label: "Video lectures (YouTube)", href: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt" },
         { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
       ],
-      sections: [{ heading: "About the course", body: "<p>How to model complex systems starting from data: a video series on dynamical systems and on the machine learning methods that are improving our ability to discover and analyse their models.</p>" }],
+      sections: [{ heading: "About the course", body: "<p>A video series by Steve Brunton on dynamical systems, with particular attention to how machine learning can help build and analyse models of complex systems from measured data.</p>" }],
     },
     "econophysics": {
       title: "Modelling Financial Markets: an Introduction to Econophysics",
@@ -342,16 +342,6 @@ const SITE = {
       ],
       sections: [{ heading: "About the course", body: "<p>An introduction to financial markets from the point of view of statistical physics and complex systems, taught by the Econophysics Lab with lecture material and tutorial sessions.</p>" }],
     },
-    "deep-learning-pytorch": {
-      title: "Deep Learning with PyTorch",
-      professor: "Cristiano De Nobili",
-      professorHref: "https://denocris.com",
-      meta: "Independent study",
-      links: [
-        { label: "My notebooks", href: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning" },
-      ],
-      sections: [{ heading: "About the course", body: "<p>Deep learning in practice with the PyTorch library. I keep the notebooks I work through in a public repository.</p>" }],
-    },
     "hands-on-machine-learning": {
       title: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
       professor: "Aurélien Géron",
@@ -360,17 +350,7 @@ const SITE = {
         { label: "The book's notebooks", href: "https://github.com/ageron/handson-ml3" },
         { label: "My notebooks", href: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning" },
       ],
-      sections: [{ heading: "About the course", body: "<p>A practical route into machine learning and deep learning in Python, built around worked notebooks. I have studied the first two chapters, on the landscape of machine learning and on an end-to-end project.</p>" }],
-    },
-    "information-theory-witten": {
-      title: "A Mini-Introduction to Information Theory",
-      professor: "Edward Witten",
-      professorHref: "https://inspirehep.net/authors/983328",
-      meta: "Reading · arXiv:1805.11965",
-      links: [
-        { label: "Paper on arXiv", href: "https://arxiv.org/abs/1805.11965" },
-      ],
-      sections: [{ heading: "About the course", body: "<p>A very short introduction to classical and quantum information theory: Shannon and von Neumann entropy, relative and conditional entropy, mutual information, and a few more detailed topics in the quantum case.</p>" }],
+      sections: [{ heading: "About the course", body: "<p>A practical route into machine learning and deep learning in Python, built around worked notebooks. The part listed here is chapters 1–2.</p>" }],
     },
     "statistical-physics-neural-networks": {
       title: "Introduction to advanced statistical physics for neural networks",
@@ -406,7 +386,7 @@ const SITE = {
       title: "Quantum Mechanics",
       professor: "Carlo Oleari",
       professorHref: "https://inspirehep.net/authors/994959",
-      meta: "University of Milano-Bicocca · 2022–2023",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43012" },
       ],
@@ -416,7 +396,7 @@ const SITE = {
       title: "Special Relativity",
       professor: "Emanuele Re",
       professorHref: "https://inspirehep.net/authors/1058529",
-      meta: "University of Milano-Bicocca · 2022–2023",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=42992" },
       ],
@@ -425,7 +405,7 @@ const SITE = {
     "nuclear-and-subnuclear-physics": {
       title: "Nuclear and Subnuclear Physics",
       professor: "<a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
-      meta: "University of Milano-Bicocca · 2022–2023",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43011" },
       ],
@@ -435,7 +415,7 @@ const SITE = {
       title: "Structure of Matter",
       professor: "Francesco Montalenti",
       professorHref: "https://lness.como.polimi.it/francescomontalenti.php",
-      meta: "University of Milano-Bicocca · 2022–2023",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43013" },
       ],
@@ -445,7 +425,7 @@ const SITE = {
       title: "Geometry 3",
       professor: "Alberto Della Vedova",
       professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova",
-      meta: "University of Milano-Bicocca · 2022–2023",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43071" },
       ],
@@ -455,7 +435,7 @@ const SITE = {
       title: "Classical Mechanics",
       professor: "Giampaolo Cristadoro",
       professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en",
-      meta: "University of Milano-Bicocca · 2021–2022",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2021–2022)", href: "https://elearning.unimib.it/course/info.php?id=36332" },
       ],
@@ -465,7 +445,7 @@ const SITE = {
       title: "Electromagnetism",
       professor: "Tommaso Tabarelli de Fatis",
       professorHref: "https://inspirehep.net/authors/1010312",
-      meta: "University of Milano-Bicocca · 2021–2022",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2021–2022)", href: "https://elearning.unimib.it/course/info.php?id=36327" },
       ],
@@ -475,7 +455,7 @@ const SITE = {
       title: "Mathematical Analysis 1",
       professor: "Simone Secchi",
       professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ",
-      meta: "University of Milano-Bicocca · 2020–2021",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2020–2021)", href: "https://elearning.unimib.it/course/info.php?id=29574" },
       ],
@@ -485,7 +465,7 @@ const SITE = {
       title: "Linear Algebra and Geometry",
       professor: "Sonia Brivio",
       professorHref: "https://en.unimib.it/sonia-brivio",
-      meta: "University of Milano-Bicocca · 2020–2021",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2020–2021)", href: "https://elearning.unimib.it/course/info.php?id=29573" },
       ],
@@ -495,7 +475,7 @@ const SITE = {
       title: "Geometry 1",
       professor: "Alberto Della Vedova",
       professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova",
-      meta: "University of Milano-Bicocca · 2023–2024",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2023–2024)", href: "https://elearning.unimib.it/course/info.php?id=49549" },
       ],
@@ -505,11 +485,23 @@ const SITE = {
       title: "Quantum Information Theory & Computing",
       professor: "Alberto Zaffaroni",
       professorHref: "https://virgilio.mib.infn.it/~zaffaron/",
-      meta: "University of Milano-Bicocca · 2023–2024",
+      meta: "University of Milano-Bicocca",
       links: [
         { label: "e-learning course page (2023–2024)", href: "https://elearning.unimib.it/course/info.php?id=52248" },
       ],
       sections: [{ heading: "About the course", body: "<p>The principles of quantum physics behind quantum computers and technologies: entanglement, Bell inequalities, qubits and their physical realizations, quantum circuits, elementary algorithms and error correction.</p>" }],
+    },
+    "geometrical-anatomy": {
+      title: "Lectures on the Geometric Anatomy of Theoretical Physics",
+      professor: "Frederic Schuller",
+      professorHref: "https://people.utwente.nl/f.p.schuller?tab=education",
+      meta: "FAU Erlangen · winter semester 2013/14",
+      links: [
+        { label: "Lecture videos (FAU.tv)", href: "https://www.fau.tv/series/lectures-on-the-geometric-anatomy-of-theoretical-physics-w13" },
+        { label: "YouTube playlist", href: "https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Twenty-eight lectures that build the mathematics of theoretical physics from the ground up: logic and set theory, topology, manifolds, Lie groups and algebras, fibre bundles, connections and curvature, closing with applications such as quantum mechanics on curved spaces and spin structures.</p>" }],
     },
   },
 
@@ -564,9 +556,9 @@ const SITE = {
           // courses actually being followed.
           heading: "Just started",
           items: [
-            { name: "Deep Learning with PyTorch", courseHref: "course.html?id=deep-learning-pytorch", professor: "Cristiano De Nobili", professorHref: "https://denocris.com", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
+            { name: "Deep Learning with PyTorch", professor: "Cristiano De Nobili", professorHref: "https://denocris.com", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
             { name: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (book, ch. 1–2)", courseHref: "course.html?id=hands-on-machine-learning", professor: "Aurélien Géron", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
-            { name: "A Mini-Introduction to Information Theory (reading)", courseHref: "course.html?id=information-theory-witten", professor: "Edward Witten", professorHref: "https://inspirehep.net/authors/983328" },
+            { name: "A Mini-Introduction to Information Theory (reading)", courseHref: "https://arxiv.org/abs/1805.11965", professor: "Edward Witten", professorHref: "https://inspirehep.net/authors/983328" },
           ],
         },
       ],
@@ -605,7 +597,7 @@ const SITE = {
         {
           heading: "Between Bachelor's and Master's (2024)",
           items: [
-            { name: "Geometrical Anatomy of Theoretical Physics", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
+            { name: "Geometrical Anatomy of Theoretical Physics", courseHref: "course.html?id=geometrical-anatomy", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
             { name: "General Relativity", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
             { name: "Fisica Teorica 1", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
             { name: "Quantum Information Theory & Computing", courseHref: "course.html?id=quantum-information-and-computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
