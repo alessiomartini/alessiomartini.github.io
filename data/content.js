@@ -84,7 +84,7 @@ const SITE = {
       professor: "Michele Pepe",
       professorHref: "https://inspirehep.net/authors/993845",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=42985" }, { label: "My exercises and report", href: "https://github.com/alessiomartini/bsc-computational-physics-exercises" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=42985" }, { label: "My exercises and report", href: "https://github.com/alessiomartini/bsc-computational-physics-exercises" }],
       sections: [
         { heading: "Aims", body: "<p>Learning the basis of numerical calculus and how to solve scientific problems with a computer.</p>" },
         {
@@ -159,7 +159,7 @@ const SITE = {
       professor: "Pietro Govoni",
       professorHref: "https://inspirehep.net/authors/1062192",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=36328" }, { label: "Our lab reports", href: "https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=36328" }, { label: "Our lab reports", href: "https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics" }],
       sections: [
         {
           heading: "Course description",
