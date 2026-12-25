@@ -375,7 +375,7 @@ const SITE = {
       title: "Generalised Symmetries in QFT and Gravity",
       professor: "Nabil Iqbal",
       professorHref: "https://www.nabiliqbal.com/",
-      meta: "TPI School on QFT and Holography · Jena · February 2024",
+      meta: "TPI School on QFT and Holography · Jena · February 2024, followed online",
       links: [
         { label: "School page", href: "https://indico.tpi.uni-jena.de/event/328/" },
         { label: "Lecture notes by the lecturer (arXiv)", href: "https://arxiv.org/abs/2407.20815" },
@@ -491,6 +491,17 @@ const SITE = {
       ],
       sections: [{ heading: "About the course", body: "<p>The principles of quantum physics behind quantum computers and technologies: entanglement, Bell inequalities, qubits and their physical realizations, quantum circuits, elementary algorithms and error correction.</p>" }],
     },
+    "gravity-and-light": {
+      title: "International Winter School on Gravity and Light",
+      professor: "Frederic Schuller",
+      professorHref: "https://people.utwente.nl/f.p.schuller?tab=education",
+      meta: "WE-Heraeus International Winter School · Linz · February 2015",
+      links: [
+        { label: "YouTube playlist", href: "https://www.youtube.com/playlist?list=PLFeEvEPtX_0S6vxxiiNPrJbLu9aK1UVC_" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-schuller-gravity-and-light" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Twenty-eight lectures on general relativity built from its mathematical foundations: topology, manifolds, connections, curvature and metrics, then spacetime, matter and Einstein gravity, with guest lectures on optical geometry, the canonical formulation and gravitational waves.</p>" }],
+    },
     "geometrical-anatomy": {
       title: "Lectures on the Geometric Anatomy of Theoretical Physics",
       professor: "Frederic Schuller",
@@ -585,7 +596,7 @@ const SITE = {
             { name: "Asymptotic symmetries, Soft Theorems, and Memory Effects: The Infrared Triangle", professor: "Mitra Prahar", professorHref: "https://scholar.google.com/citations?user=_4w2bqcAAAAJ&hl=en", place: "University of Amsterdam" },
             { name: "Introduction to higher form symmetries and their applications", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "University of Amsterdam" },
             { name: "Quantum Mechanics in the everyday world", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "University of Amsterdam" },
-            { name: "Generalised Symmetries in QFT and Gravity", courseHref: "course.html?id=generalised-symmetries-jena", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "Jena TPI School on QFT & Holography" },
+            { name: "Generalised Symmetries in QFT and Gravity", courseHref: "course.html?id=generalised-symmetries-jena", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "Jena TPI School on QFT & Holography, February 2024, followed online" },
             { name: "Exploring artificial intelligence for (quantum) physics", courseHref: "course.html?id=exploring-ai-for-q-physics", professor: "Evert van Nieuwenburg", professorHref: "https://www.linkedin.com/in/evert-van-nieuwenburg/", place: "DRSTP" },
             { name: "Topological Order and Quantum Information", courseHref: "course.html?id=topological-order-and-quantum-information", professor: "Kareljan Schoutens", professorHref: "https://www.linkedin.com/in/kareljan-schoutens-39b30849/", place: "DRSTP" },
             { name: "Lattice Gauge Theory", courseHref: "course.html?id=lattice-gauge-theory", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "DRSTP" },
@@ -595,20 +606,20 @@ const SITE = {
         {
           heading: "Between Bachelor's and Master's (2024)",
           items: [
-            { name: "Geometrical Anatomy of Theoretical Physics", courseHref: "course.html?id=geometrical-anatomy", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
-            { name: "General Relativity", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
+            { name: "Geometrical Anatomy of Theoretical Physics", courseHref: "course.html?id=geometrical-anatomy", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "FAU Erlangen", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
+            { name: "General Relativity (Gravity and Light)", courseHref: "course.html?id=gravity-and-light", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "WE-Heraeus Winter School, Linz", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-gravity-and-light" },
             { name: "Fisica Teorica 1", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
             { name: "Quantum Information Theory & Computing", courseHref: "course.html?id=quantum-information-and-computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
           ],
         },
         {
-          heading: "During the Bachelor's (2021–2024)",
+          heading: "During the Bachelor's (2020–2023)",
           items: [
             { name: "Geometry 1", courseHref: "course.html?id=geometry-1", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
           ],
         },
         {
-          heading: "During High School (2015–2021)",
+          heading: "During High School (2015–2020)",
           items: [
             { name: "Introduction to Cryptography", professor: "Andrea Previtali (Math Professor at Univ. of Milano-Bicocca)", professorHref: "https://scholar.google.com/citations?user=9qJGd8YAAAAJ&hl=en" },
           ],
@@ -635,7 +646,7 @@ const SITE = {
     {
       group: "Bachelor's Degree",
       place: "University of Milano-Bicocca",
-      years: "2021–2024",
+      years: "2020–2023",
       subgroups: [
         {
           heading: "Third Year",
@@ -672,7 +683,7 @@ const SITE = {
     {
       group: "High School Courses",
       place: "ITIS Greppi",
-      years: "2015–2021",
+      years: "2015–2020",
       items: [
         { name: "Sistemi e Reti", professor: "Vincenzo Villa", professorHref: "https://www.vincenzov.net/" },
         { name: "Telecomunicazioni", professor: "Calogero Cancellieri", professorHref: "https://www.linkedin.com/in/calogero-cancellieri-718b3523/" },
