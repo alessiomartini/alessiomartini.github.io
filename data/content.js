@@ -84,7 +84,7 @@ const SITE = {
       professor: "Michele Pepe",
       professorHref: "https://inspirehep.net/authors/993845",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=42985" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=42985" }, { label: "My exercises and report", href: "https://github.com/alessiomartini/bsc-computational-physics-exercises" }],
       sections: [
         { heading: "Aims", body: "<p>Learning the basis of numerical calculus and how to solve scientific problems with a computer.</p>" },
         {
@@ -159,7 +159,7 @@ const SITE = {
       professor: "Pietro Govoni",
       professorHref: "https://inspirehep.net/authors/1062192",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=36328" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=36328" }, { label: "Our lab reports", href: "https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics" }],
       sections: [
         {
           heading: "Course description",
@@ -196,6 +196,312 @@ const SITE = {
         { heading: "Assessment method", body: "<p>Written exam (a C program solving a given problem) followed by an oral exam discussing it.</p>" },
         { heading: "Office hours", body: "<p>Every Tuesday, 10:30–12:00, or by appointment.</p>" },
       ],
+    },
+    "condensed-matter-theory-advanced": {
+      title: "Advanced Condensed Matter Theory",
+      professor: "Vladimir Gritsev",
+      professorHref: "https://scholar.google.com/citations?user=Xw_CHScAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49556" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A course on phase transitions and critical phenomena: classical, quantum, topological and non-equilibrium ones. The tools range from exactly solvable and approximate methods to the renormalization group, conformal field theory, path integrals and geometric approaches.</p>" }],
+    },
+    "string-theory": {
+      title: "String Theory I & II",
+      professor: "Lorenz Eberhardt",
+      professorHref: "https://scholar.google.com/citations?user=eL5X9zMAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "String Theory 1, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49559" },
+        { label: "String Theory 2, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49560" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The first part quantizes the relativistic particle and then the closed bosonic string, studies string interactions with conformal field theory and derives the effective spacetime actions. The second part moves to superstring theories, the dualities that connect them and an introduction to the AdS/CFT correspondence.</p>" }],
+    },
+    "topology-in-physics": {
+      title: "Topology in Physics",
+      professor: "<a class=\"text-link\" href=\"https://www.uva.nl/en/profile/v/o/m.l.vonk/m.l.vonk.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marcel Vonk</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=PyTE1DIAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Hessel Posthuma</a>",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49247" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A course for physicists and mathematicians on the topological methods used in quantum field theory and elsewhere in modern physics. Main themes are gauge fields as connections on fiber bundles, characteristic classes, Dirac operators and index theorems, including their physics proofs.</p>" }],
+    },
+    "hydrodynamics": {
+      title: "Hydrodynamics",
+      professor: "<a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FE8TQeUAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Mazi Jalaal</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FLVIUUEAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Pedro Cosme</a>",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/48939" },
+        { label: "My homework notebooks", href: "https://github.com/alessiomartini/msc-hydrodynamics-homework" },
+        { label: "Group report on liquid fragmentation (unfinished draft)", href: "https://github.com/alessiomartini/msc-liquid-fragmentation-report" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The physics of fluid flow, built on the Navier–Stokes equation: basic and time-dependent solutions, diffusion, capillary effects, singularities, microswimmers, and non-Newtonian and active fluids, with experimental, theoretical and computational methods.</p>" }],
+    },
+    "quantum-field-theory-1-2": {
+      title: "Quantum Field Theory I & II",
+      professor: "Diego Hofman",
+      professorHref: "https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "QFT 1, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49553" },
+        { label: "QFT 2, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49554" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The first part introduces the quantization of free systems, in both the path-integral and canonical formalisms, classical field theory and Noether's theorem. The second adds interactions: representations of the Lorentz algebra, Feynman rules and tree-level scattering amplitudes.</p>" }],
+    },
+    "quantum-field-theory-3-advanced": {
+      title: "Quantum Field Theory III & Advanced",
+      professor: "Andrea Puhm",
+      professorHref: "https://scholar.google.com/citations?user=gZX3C2oAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "QFT 3, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49555" },
+        { label: "Advanced QFT, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/48755" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Quantum field theory beyond tree level: quantum electrodynamics, loop divergences, regularization and renormalization. The advanced course continues with path integrals, the Wilsonian renormalization group, conformal field theory and the breaking of symmetries.</p>" }],
+    },
+    "non-equilibrium-statistical-physics": {
+      title: "Non-equilibrium Statistical Physics",
+      professor: "Edan Lerner",
+      professorHref: "https://scholar.google.com/citations?user=fNQJKtUAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49657" },
+        { label: "My notebooks", href: "https://github.com/alessiomartini/msc-non-equilibrium-statistical-mechanics" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Statistical problems out of equilibrium: Brownian motion and Langevin dynamics, the Fokker–Planck equation, linear response and fluctuation-dissipation relations, random walks, anomalous diffusion and extreme-value statistics, with a strong numerical component.</p>" }],
+    },
+    "algebraic-topology-1": {
+      title: "Algebraic Topology 1",
+      professor: "<a class=\"text-link\" href=\"https://research.vu.nl/en/persons/inbar-klang/\" target=\"_blank\" rel=\"noopener noreferrer\">Inbar Klang</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=JanZktsAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Lennart Meier</a>",
+      meta: "Mastermath · 2024–2025",
+      links: [
+        { label: "Mastermath course page (Fall 2024)", href: "https://elo.mastermath.nl/course/info.php?id=1071" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>An introduction to the basic tools of algebraic topology: homotopy groups, then homology and cohomology, which are harder to define but far easier to compute. They are used, for example, to show that two spaces are not homeomorphic.</p>" }],
+    },
+    "differential-geometry": {
+      title: "Differential Geometry",
+      professor: "Marius Crainic",
+      professorHref: "https://scholar.google.com/citations?user=HSmygYcAAAAJ&hl=en",
+      meta: "Mastermath · 2024–2025",
+      links: [
+        { label: "Mastermath course page (Fall 2024)", href: "https://elo.mastermath.nl/course/info.php?id=1073" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Vector bundles and principal bundles and their geometry (connections and curvature), with their role in describing structures on manifolds such as Riemannian metrics and foliations. The Lie group theory needed is introduced along the way.</p>" }],
+    },
+    "categories-and-modules": {
+      title: "Categories and Modules",
+      professor: "<a class=\"text-link\" href=\"https://www.math.leidenuniv.nl/~edix/\" target=\"_blank\" rel=\"noopener noreferrer\">Bas Edixhoven</a>, <a class=\"text-link\" href=\"https://davidholmes.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">David Holmes</a>, <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/rob-de-jeu/\" target=\"_blank\" rel=\"noopener noreferrer\">Rob de Jeu</a>, <a class=\"text-link\" href=\"https://staff.fnwi.uva.nl/a.l.kret/\" target=\"_blank\" rel=\"noopener noreferrer\">Arno Kret</a>, <a class=\"text-link\" href=\"https://www.math.ru.nl/~sagave/\" target=\"_blank\" rel=\"noopener noreferrer\">Steffen Sagave</a>",
+      meta: "Mastermath",
+      links: [
+        { label: "Mastermath course page", href: "https://elo.mastermath.nl/course/info.php?id=125" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A short intensive course on the language of categories and modules. Mastermath recommends it as background for other master's courses, among them Algebraic Topology.</p>" }],
+    },
+    "mit-18642-math-finance": {
+      title: "Topics in Mathematics with Applications in Finance",
+      professor: "<a class=\"text-link\" href=\"https://math.mit.edu/directory/profile.html?pid=1521\" target=\"_blank\" rel=\"noopener noreferrer\">Peter Kempthorne</a>, Vasily Strela, Jake Xia",
+      meta: "MIT 18.642 · MIT OpenCourseWare · Fall 2024",
+      links: [
+        { label: "MIT OpenCourseWare", href: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>An MIT course on the mathematical techniques used in the financial industry: linear algebra, probability, statistics, stochastic processes and numerical methods. Lectures by mathematicians alternate with lectures by industry professionals on the applications.</p>" }],
+    },
+    "money-and-banking": {
+      title: "Economics of Money and Banking",
+      professor: "Perry Mehrling",
+      professorHref: "https://sites.bu.edu/perry/",
+      meta: "Columbia University",
+      links: [
+        { label: "Video lectures (YouTube)", href: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Perry Mehrling's course on the monetary system: the mechanics of money today, how the present arrangement developed and the direction it is taking.</p>" }],
+    },
+    "dynamical-systems-machine-learning": {
+      title: "Dynamical Systems (with Machine Learning)",
+      professor: "Steve Brunton",
+      professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en",
+      meta: "University of Washington",
+      links: [
+        { label: "Video lectures (YouTube)", href: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A video series by Steve Brunton on dynamical systems, with particular attention to how machine learning can help build and analyse models of complex systems from measured data.</p>" }],
+    },
+    "econophysics": {
+      title: "Modelling Financial Markets: an Introduction to Econophysics",
+      professor: "Michael Benzaquen",
+      professorHref: "https://www.econophysix.com/michaelbenzaquen",
+      meta: "École Polytechnique",
+      links: [
+        { label: "Course materials (Econophysics Lab)", href: "https://www.econophysix.com/resources" },
+        { label: "My tutorial notebooks", href: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>An introduction to financial markets from the point of view of statistical physics and complex systems, taught by the Econophysics Lab with lecture material and tutorial sessions.</p>" }],
+    },
+    "hands-on-machine-learning": {
+      title: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow",
+      professor: "Aurélien Géron",
+      meta: "Book, chapters 1–2",
+      links: [
+        { label: "The book's notebooks", href: "https://github.com/ageron/handson-ml3" },
+        { label: "My notebooks", href: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A practical route into machine learning and deep learning in Python, built around worked notebooks. The part listed here is chapters 1–2.</p>" }],
+    },
+    "statistical-physics-neural-networks": {
+      title: "Introduction to advanced statistical physics for neural networks",
+      professor: "Tuan Pham",
+      professorHref: "https://scholar.google.com/citations?user=LKzkz-kAAAAJ&hl=en",
+      meta: "Adv. Topics in Theoretical Physics — DRSTP · Autumn 2026",
+      links: [
+        { label: "DRSTP course page", href: "https://www.drstp.nl/events/advanced-topics-in-theoretical-physics-autumn-2026/" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Tools for the collective behaviour and thermodynamics of large systems of interacting neurons: dynamical mean-field theory for non-reciprocal networks, the interplay of plasticity and entropy production, message passing on sparse networks, and replica and field-theory methods for the Hopfield model.</p>" }],
+    },
+    "emergent-neurosystems-workshop": {
+      title: "Emergent Computations in Neural and Behavioural Systems",
+      professor: "Organised by the Dutch Institute for Emergent Phenomena",
+      meta: "Workshop · Amsterdam · September 2026",
+      links: [
+        { label: "Workshop page", href: "https://d-iep.org/event/workshopemergentneurosystems" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A one-day workshop looking for a common theoretical language for emergent computation in neural and behavioural systems, and for new interdisciplinary research directions.</p>" }],
+    },
+    "generalised-symmetries-jena": {
+      title: "Generalised Symmetries in QFT and Gravity",
+      professor: "Nabil Iqbal",
+      professorHref: "https://www.nabiliqbal.com/",
+      meta: "TPI School on QFT and Holography · Jena · February 2024",
+      links: [
+        { label: "School page", href: "https://indico.tpi.uni-jena.de/event/328/" },
+        { label: "Lecture notes by the lecturer (arXiv)", href: "https://arxiv.org/abs/2407.20815" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Lectures at a school on entanglement and symmetries, giving an elementary introduction to generalized global symmetries: higher-form symmetries and their use in gauge theories, statistical mechanics, anomalies and magnetohydrodynamics.</p>" }],
+    },
+    "quantum-mechanics": {
+      title: "Quantum Mechanics",
+      professor: "Carlo Oleari",
+      professorHref: "https://inspirehep.net/authors/994959",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43012" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The foundations of quantum mechanics: the Schrödinger equation and its probabilistic interpretation, the uncertainty principle, the harmonic oscillator and the hydrogen atom, angular momentum and spin, identical particles and perturbation theory.</p>" }],
+    },
+    "special-relativity": {
+      title: "Special Relativity",
+      professor: "Emanuele Re",
+      professorHref: "https://inspirehep.net/authors/1058529",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=42992" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Einstein's special relativity and the covariant formulation of dynamics and electromagnetism, followed by the relativistic Lagrangian formalism and classical scalar and vector field theory, the starting point for quantum field theory.</p>" }],
+    },
+    "nuclear-and-subnuclear-physics": {
+      title: "Nuclear and Subnuclear Physics",
+      professor: "<a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43011" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A modern introduction to elementary particles and nuclei: relativistic kinematics, particle detectors, symmetries, the electromagnetic, strong and weak interactions, nuclear models and radioactive decays.</p>" }],
+    },
+    "structure-of-matter": {
+      title: "Structure of Matter",
+      professor: "Francesco Montalenti",
+      professorHref: "https://lness.como.polimi.it/francescomontalenti.php",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43013" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Atoms, molecules and crystalline solids described with quantum and statistical mechanics: many-electron atoms and the periodic table, chemical bonding and molecular spectra, band theory, metals and semiconductors.</p>" }],
+    },
+    "geometry-3": {
+      title: "Geometry 3",
+      professor: "Alberto Della Vedova",
+      professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43071" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The fundamental group and covering spaces, then differentiable manifolds: tangent bundle, vector fields and their flows, differential forms, Stokes' theorem and de Rham cohomology.</p>" }],
+    },
+    "classical-mechanics": {
+      title: "Classical Mechanics",
+      professor: "Giampaolo Cristadoro",
+      professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2021–2022)", href: "https://elearning.unimib.it/course/info.php?id=36332" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Classical mechanics from Newton to Lagrange and Hamilton, together with the mathematics needed to use it: second-order differential equations, qualitative analysis of dynamical systems, stability and variational methods.</p>" }],
+    },
+    "electromagnetism": {
+      title: "Electromagnetism",
+      professor: "Tommaso Tabarelli de Fatis",
+      professorHref: "https://inspirehep.net/authors/1010312",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2021–2022)", href: "https://elearning.unimib.it/course/info.php?id=36327" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Electrostatics and magnetostatics in vacuum and in matter, steady currents, electromagnetic induction, electromagnetic waves and optics. The page is that of the Fisica II course.</p>" }],
+    },
+    "mathematical-analysis-1": {
+      title: "Mathematical Analysis 1",
+      professor: "Simone Secchi",
+      professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2020–2021)", href: "https://elearning.unimib.it/course/info.php?id=29574" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Real and complex numbers and the calculus of functions of one real variable: limits, continuity, derivatives and integrals, then numerical sequences and series.</p>" }],
+    },
+    "linear-algebra-and-geometry": {
+      title: "Linear Algebra and Geometry",
+      professor: "Sonia Brivio",
+      professorHref: "https://en.unimib.it/sonia-brivio",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2020–2021)", href: "https://elearning.unimib.it/course/info.php?id=29573" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Vector spaces, linear systems and affine geometry, linear maps and matrices, diagonalization, scalar and Hermitian products and the spectral theorem.</p>" }],
+    },
+    "geometry-1": {
+      title: "Geometry 1",
+      professor: "Alberto Della Vedova",
+      professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2023–2024)", href: "https://elearning.unimib.it/course/info.php?id=49549" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The basics of general topology (metric and topological spaces, continuity, quotients, compactness, connectedness), with a look at the geometry of Euclidean and projective spaces.</p>" }],
+    },
+    "quantum-information-and-computing": {
+      title: "Quantum Information Theory & Computing",
+      professor: "Alberto Zaffaroni",
+      professorHref: "https://virgilio.mib.infn.it/~zaffaron/",
+      meta: "University of Milano-Bicocca",
+      links: [
+        { label: "e-learning course page (2023–2024)", href: "https://elearning.unimib.it/course/info.php?id=52248" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The principles of quantum physics behind quantum computers and technologies: entanglement, Bell inequalities, qubits and their physical realizations, quantum circuits, elementary algorithms and error correction.</p>" }],
+    },
+    "geometrical-anatomy": {
+      title: "Lectures on the Geometric Anatomy of Theoretical Physics",
+      professor: "Frederic Schuller",
+      professorHref: "https://people.utwente.nl/f.p.schuller?tab=education",
+      meta: "FAU Erlangen · winter semester 2013/14",
+      links: [
+        { label: "Lecture videos (FAU.tv)", href: "https://www.fau.tv/series/lectures-on-the-geometric-anatomy-of-theoretical-physics-w13" },
+        { label: "YouTube playlist", href: "https://www.youtube.com/playlist?list=PLPH7f_7ZlzxTi6kS4vCmv4ZKm9u8g5yic" },
+        { label: "My LaTeX notes", href: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Twenty-eight lectures that build the mathematics of theoretical physics from the ground up: logic and set theory, topology, manifolds, Lie groups and algebras, fibre bundles, connections and curvature, closing with applications such as quantum mechanics on curved spaces and spin structures.</p>" }],
     },
   },
 
@@ -239,10 +545,10 @@ const SITE = {
         {
           heading: "In progress",
           items: [
-            { name: "Topics in Mathematics with Applications in Finance (MIT 18.642, Fall 2024)", courseHref: "https://ocw.mit.edu/courses/18-642-topics-in-mathematics-with-applications-in-finance-fall-2024/", professor: "Peter Kempthorne", professorHref: "https://math.mit.edu/directory/profile.html?pid=1521", place: "with Vasily Strela and Jake Xia, MIT OpenCourseWare", notesHref: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
-            { name: "Economics of Money and Banking", courseHref: "https://www.youtube.com/playlist?list=PLSuwqsAnJMtwZEwkJgHZCod2xP9b7skF5", professor: "Perry Mehrling", professorHref: "https://sites.bu.edu/perry/", place: "Columbia University", notesHref: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
-            { name: "Dynamical Systems (with Machine Learning)", courseHref: "https://www.youtube.com/playlist?list=PLMrJAkhIeNNR6DzT17-MM1GHLkuYVjhyt", professor: "Steve Brunton", professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en", place: "University of Washington", notesHref: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
-            { name: "Modelling Financial Markets: an Introduction to Econophysics", courseHref: "https://www.econophysix.com/resources", professor: "Michael Benzaquen", professorHref: "https://www.econophysix.com/michaelbenzaquen", place: "École Polytechnique", notesHref: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen", notesLabel: "my tutorial notebooks" },
+            { name: "Topics in Mathematics with Applications in Finance (MIT 18.642, Fall 2024)", courseHref: "course.html?id=mit-18642-math-finance", professor: "Peter Kempthorne", professorHref: "https://math.mit.edu/directory/profile.html?pid=1521", place: "with Vasily Strela and Jake Xia, MIT OpenCourseWare", notesHref: "https://github.com/alessiomartini/lecture-notes-mit-18642-math-finance" },
+            { name: "Economics of Money and Banking", courseHref: "course.html?id=money-and-banking", professor: "Perry Mehrling", professorHref: "https://sites.bu.edu/perry/", place: "Columbia University", notesHref: "https://github.com/alessiomartini/lecture-notes-mehrling-money-and-banking" },
+            { name: "Dynamical Systems (with Machine Learning)", courseHref: "course.html?id=dynamical-systems-machine-learning", professor: "Steve Brunton", professorHref: "https://scholar.google.com/citations?user=TjzWdigAAAAJ&hl=en", place: "University of Washington", notesHref: "https://github.com/alessiomartini/lecture-notes-brunton-dynamical-systems-data" },
+            { name: "Modelling Financial Markets: an Introduction to Econophysics", courseHref: "course.html?id=econophysics", professor: "Michael Benzaquen", professorHref: "https://www.econophysix.com/michaelbenzaquen", place: "École Polytechnique", notesHref: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen", notesLabel: "my tutorial notebooks" },
           ],
         },
         {
@@ -251,7 +557,7 @@ const SITE = {
           heading: "Just started",
           items: [
             { name: "Deep Learning with PyTorch", professor: "Cristiano De Nobili", professorHref: "https://denocris.com", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
-            { name: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (book, ch. 1–2)", courseHref: "https://github.com/ageron/handson-ml3", professor: "Aurélien Géron", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
+            { name: "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow (book, ch. 1–2)", courseHref: "course.html?id=hands-on-machine-learning", professor: "Aurélien Géron", notesHref: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning", notesLabel: "my notebooks" },
             { name: "A Mini-Introduction to Information Theory (reading)", courseHref: "https://arxiv.org/abs/1805.11965", professor: "Edward Witten", professorHref: "https://inspirehep.net/authors/983328" },
           ],
         },
@@ -271,8 +577,8 @@ const SITE = {
         {
           heading: "Since graduating (2026–)",
           items: [
-            { name: "Introduction to advanced statistical physics for neural networks", courseHref: "https://www.drstp.nl/events/advanced-topics-in-theoretical-physics-autumn-2026/", professor: "Tuan Pham", professorHref: "https://scholar.google.com/citations?user=LKzkz-kAAAAJ&hl=en", place: "DRSTP" },
-            { name: "Emergent NeuroSystems (Workshop)", courseHref: "https://www.d-iep.org/workshopemergentneurosystems", place: "D-IEP" },
+            { name: "Introduction to advanced statistical physics for neural networks", courseHref: "course.html?id=statistical-physics-neural-networks", professor: "Tuan Pham", professorHref: "https://scholar.google.com/citations?user=LKzkz-kAAAAJ&hl=en", place: "DRSTP" },
+            { name: "Emergent NeuroSystems (Workshop)", courseHref: "course.html?id=emergent-neurosystems-workshop", place: "D-IEP" },
           ],
         },
         {
@@ -281,26 +587,26 @@ const SITE = {
             { name: "Asymptotic symmetries, Soft Theorems, and Memory Effects: The Infrared Triangle", professor: "Mitra Prahar", professorHref: "https://scholar.google.com/citations?user=_4w2bqcAAAAJ&hl=en", place: "University of Amsterdam" },
             { name: "Introduction to higher form symmetries and their applications", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "University of Amsterdam" },
             { name: "Quantum Mechanics in the everyday world", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "University of Amsterdam" },
-            { name: "Generalised Symmetries in QFT and Gravity", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "Jena TPI School on QFT & Holography" },
+            { name: "Generalised Symmetries in QFT and Gravity", courseHref: "course.html?id=generalised-symmetries-jena", professor: "Nabil Iqbal", professorHref: "https://www.nabiliqbal.com/", place: "Jena TPI School on QFT & Holography" },
             { name: "Exploring artificial intelligence for (quantum) physics", courseHref: "course.html?id=exploring-ai-for-q-physics", professor: "Evert van Nieuwenburg", professorHref: "https://www.linkedin.com/in/evert-van-nieuwenburg/", place: "DRSTP" },
             { name: "Topological Order and Quantum Information", courseHref: "course.html?id=topological-order-and-quantum-information", professor: "Kareljan Schoutens", professorHref: "https://www.linkedin.com/in/kareljan-schoutens-39b30849/", place: "DRSTP" },
             { name: "Lattice Gauge Theory", courseHref: "course.html?id=lattice-gauge-theory", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "DRSTP" },
-            "Categories and Modules — <a class=\"text-link\" href=\"https://www.math.leidenuniv.nl/~edix/\" target=\"_blank\" rel=\"noopener noreferrer\">Bas Edixhoven</a>, <a class=\"text-link\" href=\"https://davidholmes.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">David Holmes</a>, <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/rob-de-jeu/\" target=\"_blank\" rel=\"noopener noreferrer\">Rob de Jeu</a>, <a class=\"text-link\" href=\"https://staff.fnwi.uva.nl/a.l.kret/\" target=\"_blank\" rel=\"noopener noreferrer\">Arno Kret</a>, <a class=\"text-link\" href=\"https://www.math.ru.nl/~sagave/\" target=\"_blank\" rel=\"noopener noreferrer\">Steffen Sagave</a> (Mastermath)",
+            "<a class=\"text-link\" href=\"course.html?id=categories-and-modules\">Categories and Modules</a> — <a class=\"text-link\" href=\"https://www.math.leidenuniv.nl/~edix/\" target=\"_blank\" rel=\"noopener noreferrer\">Bas Edixhoven</a>, <a class=\"text-link\" href=\"https://davidholmes.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">David Holmes</a>, <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/rob-de-jeu/\" target=\"_blank\" rel=\"noopener noreferrer\">Rob de Jeu</a>, <a class=\"text-link\" href=\"https://staff.fnwi.uva.nl/a.l.kret/\" target=\"_blank\" rel=\"noopener noreferrer\">Arno Kret</a>, <a class=\"text-link\" href=\"https://www.math.ru.nl/~sagave/\" target=\"_blank\" rel=\"noopener noreferrer\">Steffen Sagave</a> (Mastermath)",
           ],
         },
         {
           heading: "Between Bachelor's and Master's (2024)",
           items: [
-            { name: "Geometrical Anatomy of Theoretical Physics", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
+            { name: "Geometrical Anatomy of Theoretical Physics", courseHref: "course.html?id=geometrical-anatomy", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
             { name: "General Relativity", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
             { name: "Fisica Teorica 1", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
-            { name: "Quantum Information Theory & Computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
+            { name: "Quantum Information Theory & Computing", courseHref: "course.html?id=quantum-information-and-computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
           ],
         },
         {
           heading: "During the Bachelor's (2021–2024)",
           items: [
-            { name: "Geometry 1", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
+            { name: "Geometry 1", courseHref: "course.html?id=geometry-1", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
           ],
         },
         {
@@ -317,15 +623,15 @@ const SITE = {
       years: "2024–2026",
       items: [
         "<strong>Master's Thesis</strong> — Non-invertible Symmetries in QFT and Gravity, supervised by <a class=\"text-link\" href=\"https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html\" target=\"_blank\" rel=\"noopener noreferrer\">Diego Hofman</a> (<a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-thesis-non-invertible-symmetries\" target=\"_blank\" rel=\"noopener noreferrer\">repo</a>)",
-        { name: "Condensed Matter Theory Advanced", professor: "Vladimir Gritsev", professorHref: "https://scholar.google.com/citations?user=Xw_CHScAAAAJ&hl=en" },
-        { name: "String Theory I & II", professor: "Lorenz Eberhardt", professorHref: "https://scholar.google.com/citations?user=eL5X9zMAAAAJ&hl=en" },
-        "Topology in Physics — <a class=\"text-link\" href=\"https://www.uva.nl/en/profile/v/o/m.l.vonk/m.l.vonk.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marcel Vonk</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=PyTE1DIAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Hessel Posthuma</a>",
-        "Hydrodynamics — <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FE8TQeUAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Mazi Jalaal</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FLVIUUEAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Pedro Cosme</a>",
-        { name: "Quantum Field Theory III & Advanced", professor: "Andrea Puhm", professorHref: "https://scholar.google.com/citations?user=gZX3C2oAAAAJ&hl=en" },
-        { name: "Quantum Field Theory I & II", professor: "Diego Hofman", professorHref: "https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html" },
-        { name: "Non-equilibrium Statistical Physics", professor: "Edan Lerner", professorHref: "https://scholar.google.com/citations?user=fNQJKtUAAAAJ&hl=en" },
-        "Algebraic Topology 1 — <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/inbar-klang/\" target=\"_blank\" rel=\"noopener noreferrer\">Inbar Klang</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=JanZktsAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Lennart Meier</a> (Mastermath)",
-        { name: "Differential Geometry (Mastermath)", professor: "Marius Crainic", professorHref: "https://scholar.google.com/citations?user=HSmygYcAAAAJ&hl=en" },
+        { name: "Condensed Matter Theory Advanced", courseHref: "course.html?id=condensed-matter-theory-advanced", professor: "Vladimir Gritsev", professorHref: "https://scholar.google.com/citations?user=Xw_CHScAAAAJ&hl=en" },
+        { name: "String Theory I & II", courseHref: "course.html?id=string-theory", professor: "Lorenz Eberhardt", professorHref: "https://scholar.google.com/citations?user=eL5X9zMAAAAJ&hl=en" },
+        "<a class=\"text-link\" href=\"course.html?id=topology-in-physics\">Topology in Physics</a> — <a class=\"text-link\" href=\"https://www.uva.nl/en/profile/v/o/m.l.vonk/m.l.vonk.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marcel Vonk</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=PyTE1DIAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Hessel Posthuma</a>",
+        "<a class=\"text-link\" href=\"course.html?id=hydrodynamics\">Hydrodynamics</a> — <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FE8TQeUAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Mazi Jalaal</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FLVIUUEAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Pedro Cosme</a>",
+        { name: "Quantum Field Theory III & Advanced", courseHref: "course.html?id=quantum-field-theory-3-advanced", professor: "Andrea Puhm", professorHref: "https://scholar.google.com/citations?user=gZX3C2oAAAAJ&hl=en" },
+        { name: "Quantum Field Theory I & II", courseHref: "course.html?id=quantum-field-theory-1-2", professor: "Diego Hofman", professorHref: "https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html" },
+        { name: "Non-equilibrium Statistical Physics", courseHref: "course.html?id=non-equilibrium-statistical-physics", professor: "Edan Lerner", professorHref: "https://scholar.google.com/citations?user=fNQJKtUAAAAJ&hl=en" },
+        "<a class=\"text-link\" href=\"course.html?id=algebraic-topology-1\">Algebraic Topology 1</a> — <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/inbar-klang/\" target=\"_blank\" rel=\"noopener noreferrer\">Inbar Klang</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=JanZktsAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Lennart Meier</a> (Mastermath)",
+        { name: "Differential Geometry (Mastermath)", courseHref: "course.html?id=differential-geometry", professor: "Marius Crainic", professorHref: "https://scholar.google.com/citations?user=HSmygYcAAAAJ&hl=en" },
       ],
     },
     {
@@ -337,19 +643,19 @@ const SITE = {
           heading: "Third Year",
           items: [
             "<strong>Bachelor's Thesis</strong> — Anomalies in Quantum Mechanics, supervised by Noppadol Mekareeya (<a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-thesis-scale-anomaly-in-qm\" target=\"_blank\" rel=\"noopener noreferrer\">repo</a>)",
-            { name: "Quantum Mechanics", professor: "Carlo Oleari", professorHref: "https://inspirehep.net/authors/994959" },
-            { name: "Special Relativity", professor: "Emanuele Re", professorHref: "https://inspirehep.net/authors/1058529" },
-            "Nuclear and Subnuclear Physics — <a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
-            { name: "Structure of Matter", professor: "Francesco Montalenti", professorHref: "https://lness.como.polimi.it/francescomontalenti.php" },
-            { name: "Geometry 3", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
+            { name: "Quantum Mechanics", courseHref: "course.html?id=quantum-mechanics", professor: "Carlo Oleari", professorHref: "https://inspirehep.net/authors/994959" },
+            { name: "Special Relativity", courseHref: "course.html?id=special-relativity", professor: "Emanuele Re", professorHref: "https://inspirehep.net/authors/1058529" },
+            "<a class=\"text-link\" href=\"course.html?id=nuclear-and-subnuclear-physics\">Nuclear and Subnuclear Physics</a> — <a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
+            { name: "Structure of Matter", courseHref: "course.html?id=structure-of-matter", professor: "Francesco Montalenti", professorHref: "https://lness.como.polimi.it/francescomontalenti.php" },
+            { name: "Geometry 3", courseHref: "course.html?id=geometry-3", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
             { name: "Computational Physics", courseHref: "course.html?id=computational-physics-lab", professor: "Michele Pepe", professorHref: "https://inspirehep.net/authors/993845" },
           ],
         },
         {
           heading: "Second Year",
           items: [
-            { name: "Classical Mechanics", professor: "Giampaolo Cristadoro", professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en" },
-            { name: "Electromagnetism", professor: "Tommaso Tabarelli de Fatis", professorHref: "https://inspirehep.net/authors/1010312" },
+            { name: "Classical Mechanics", courseHref: "course.html?id=classical-mechanics", professor: "Giampaolo Cristadoro", professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en" },
+            { name: "Electromagnetism", courseHref: "course.html?id=electromagnetism", professor: "Tommaso Tabarelli de Fatis", professorHref: "https://inspirehep.net/authors/1010312" },
             { name: "Mathematical Methods for Physics", courseHref: "course.html?id=mathematical-methods-for-physics", professor: "Silvia Penati", professorHref: "https://scholar.google.com/citations?user=DRw8L7oAAAAJ&hl=en" },
             { name: "Physics Laboratory 2", courseHref: "course.html?id=physical-lab-2", professor: "Pietro Govoni", professorHref: "https://inspirehep.net/authors/1062192" },
           ],
@@ -357,8 +663,8 @@ const SITE = {
         {
           heading: "First Year",
           items: [
-            { name: "Mathematical Analysis 1", professor: "Simone Secchi", professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ" },
-            { name: "Linear Algebra and Geometry", professor: "Sonia Brivio", professorHref: "https://en.unimib.it/sonia-brivio" },
+            { name: "Mathematical Analysis 1", courseHref: "course.html?id=mathematical-analysis-1", professor: "Simone Secchi", professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ" },
+            { name: "Linear Algebra and Geometry", courseHref: "course.html?id=linear-algebra-and-geometry", professor: "Sonia Brivio", professorHref: "https://en.unimib.it/sonia-brivio" },
             { name: "Physics Laboratory 1", courseHref: "course.html?id=physical-lab-1", professor: "Claudia Riccardi", professorHref: "https://scholar.google.com/citations?user=GJCUZC0AAAAJ&hl=en" },
             { name: "Laboratory of Computer Science", courseHref: "course.html?id=laboratory-of-computer-science", professor: "Federico Nati", professorHref: "https://federiconati.it/" },
           ],
@@ -388,7 +694,7 @@ const SITE = {
 
   projects: [
     {
-      category: "Academic: Theses & Lecture Notes",
+      category: "Academic: Theses & Coursework",
       items: [
         {
           name: "MSc Thesis: Continuous Non-Invertible Symmetries",
@@ -406,6 +712,30 @@ const SITE = {
           pdf: "pdfs/Tesi_Martini_867624_v3.pdf",
           screenshots: ["images/projects/bsc-thesis-scale-anomaly-in-qm/1.jpg", "images/projects/bsc-thesis-scale-anomaly-in-qm/2.jpg", "images/projects/bsc-thesis-scale-anomaly-in-qm/3.jpg"],
         },
+        {
+          name: "Econophysics: Tutorial Notebooks",
+          description: "Worked solutions, in Python notebooks, to the tutorial exercises of Michael Benzaquen's course Modelling Financial Markets (École Polytechnique).",
+          repo: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen",
+          type: "Notes",
+        },
+        {
+          name: "Machine & Deep Learning: Notebooks",
+          description: "Study log of notebooks from three courses (Géron's book, PyTorch, deep learning), from running the textbook code to implementing the layers myself.",
+          repo: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning",
+          type: "Notes",
+        },
+        {
+          name: "Course Exercises & Coursework",
+          description: "Exercises, lab write-ups and homework from the Bachelor's and Master's courses, one repository each: <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-computational-physics-exercises\" target=\"_blank\" rel=\"noopener noreferrer\">Computational Physics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-1-mechanics-and-waves\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 1</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-hydrodynamics-homework\" target=\"_blank\" rel=\"noopener noreferrer\">Hydrodynamics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-non-equilibrium-statistical-mechanics\" target=\"_blank\" rel=\"noopener noreferrer\">Non-Equilibrium Statistical Mechanics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 2</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-intro-to-c-programming\" target=\"_blank\" rel=\"noopener noreferrer\">Introduction to C</a> and a <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-liquid-fragmentation-report\" target=\"_blank\" rel=\"noopener noreferrer\">short report on liquid fragmentation</a>.",
+          type: "Notes",
+        },
+      ],
+    },
+    {
+      category: "Lecture Notes",
+      // Listed apart from the other projects, under its own heading.
+      separate: true,
+      items: [
         {
           name: "Data-Driven Dynamical Systems: Lecture Notes",
           description: "LaTeX study notes of Steve Brunton's video course on dynamical systems and machine learning, with every point linked to the second of the video where it is said and the Matlab demos rewritten in Python.",
@@ -432,23 +762,6 @@ const SITE = {
           pdf: "pdfs/lecture-notes-economics-of-money-and-banking.pdf",
           status: "In progress",
           screenshots: ["images/projects/lecture-notes-economics-of-money-and-banking/1.jpg", "images/projects/lecture-notes-economics-of-money-and-banking/2.jpg", "images/projects/lecture-notes-economics-of-money-and-banking/3.jpg"],
-        },
-        {
-          name: "Econophysics: Tutorial Notebooks",
-          description: "Worked solutions, in Python notebooks, to the tutorial exercises of Michael Benzaquen's course Modelling Financial Markets (École Polytechnique).",
-          repo: "https://github.com/alessiomartini/notebooks-econophysics-benzaquen",
-          type: "Notes",
-        },
-        {
-          name: "Machine & Deep Learning: Notebooks",
-          description: "Study log of notebooks from three courses (Géron's book, PyTorch, deep learning), from running the textbook code to implementing the layers myself.",
-          repo: "https://github.com/alessiomartini/notebooks-ml-and-deep-learning",
-          type: "Notes",
-        },
-        {
-          name: "Course Exercises & Coursework",
-          description: "Exercises, lab write-ups and homework from the Bachelor's and Master's courses, one repository each: <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-computational-physics-exercises\" target=\"_blank\" rel=\"noopener noreferrer\">Computational Physics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-1-mechanics-and-waves\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 1</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-hydrodynamics-homework\" target=\"_blank\" rel=\"noopener noreferrer\">Hydrodynamics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-non-equilibrium-statistical-mechanics\" target=\"_blank\" rel=\"noopener noreferrer\">Non-Equilibrium Statistical Mechanics</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics\" target=\"_blank\" rel=\"noopener noreferrer\">Physics Lab 2</a>, <a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-intro-to-c-programming\" target=\"_blank\" rel=\"noopener noreferrer\">Introduction to C</a> and a <a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-liquid-fragmentation-report\" target=\"_blank\" rel=\"noopener noreferrer\">short report on liquid fragmentation</a>.",
-          type: "Notes",
         },
       ],
     },

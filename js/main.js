@@ -104,8 +104,19 @@
     const container = document.getElementById("projects-list");
     let clicks = {};
     try { clicks = JSON.parse(localStorage.getItem("project-clicks")) || {}; } catch (e) {}
-    const items = [];
-    categories.forEach((c) => c.items.forEach((p) => items.push(p)));
+    // One list for everything, plus one headed list per category marked `separate`.
+    const main = [];
+    categories.filter((c) => !c.separate).forEach((c) => main.push(...c.items));
+    const addGroup = () => container.appendChild(el("div", "project-group"));
+    appendProjectList(addGroup(), main, clicks);
+    categories.filter((c) => c.separate).forEach((c) => {
+      const group = addGroup();
+      group.appendChild(el("h3", "project-category", c.category));
+      appendProjectList(group, c.items.slice(), clicks);
+    });
+  }
+
+  function appendProjectList(container, items, clicks) {
     const order = new Map(items.map((p, i) => [p, i]));
     items.sort((a, b) => (clicks[b.name] || 0) - (clicks[a.name] || 0) || order.get(a) - order.get(b));
 
