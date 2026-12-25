@@ -84,7 +84,7 @@ const SITE = {
       professor: "Michele Pepe",
       professorHref: "https://inspirehep.net/authors/993845",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=42985" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=42985" }, { label: "My exercises and report", href: "https://github.com/alessiomartini/bsc-computational-physics-exercises" }],
       sections: [
         { heading: "Aims", body: "<p>Learning the basis of numerical calculus and how to solve scientific problems with a computer.</p>" },
         {
@@ -131,7 +131,7 @@ const SITE = {
       professor: "Claudia Riccardi",
       professorHref: "https://scholar.google.com/citations?user=GJCUZC0AAAAJ&hl=en",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=32534#en" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/info.php?id=32534#en" }, { label: "My lab data and reports", href: "https://github.com/alessiomartini/bsc-physics-lab-1-mechanics-and-waves" }],
       sections: [
         {
           heading: "Aims",
@@ -159,7 +159,7 @@ const SITE = {
       professor: "Pietro Govoni",
       professorHref: "https://inspirehep.net/authors/1062192",
       meta: "University of Milano-Bicocca",
-      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=36328" }],
+      links: [{ label: "e-learning course page", href: "https://elearning.unimib.it/course/view.php?id=36328" }, { label: "Our lab reports", href: "https://github.com/alessiomartini/bsc-physics-lab-2-circuits-and-optics" }],
       sections: [
         {
           heading: "Course description",
@@ -196,6 +196,108 @@ const SITE = {
         { heading: "Assessment method", body: "<p>Written exam (a C program solving a given problem) followed by an oral exam discussing it.</p>" },
         { heading: "Office hours", body: "<p>Every Tuesday, 10:30–12:00, or by appointment.</p>" },
       ],
+    },
+    "condensed-matter-theory-advanced": {
+      title: "Advanced Condensed Matter Theory",
+      professor: "Vladimir Gritsev",
+      professorHref: "https://scholar.google.com/citations?user=Xw_CHScAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49556" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A course on phase transitions and critical phenomena: classical, quantum, topological and non-equilibrium ones. The tools range from exactly solvable and approximate methods to the renormalization group, conformal field theory, path integrals and geometric approaches.</p>" }],
+    },
+    "string-theory": {
+      title: "String Theory I & II",
+      professor: "Lorenz Eberhardt",
+      professorHref: "https://scholar.google.com/citations?user=eL5X9zMAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "String Theory 1, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49559" },
+        { label: "String Theory 2, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49560" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The first part quantizes the relativistic particle and then the closed bosonic string, studies string interactions with conformal field theory and derives the effective spacetime actions. The second part moves to superstring theories, the dualities that connect them and an introduction to the AdS/CFT correspondence.</p>" }],
+    },
+    "topology-in-physics": {
+      title: "Topology in Physics",
+      professor: "<a class=\"text-link\" href=\"https://www.uva.nl/en/profile/v/o/m.l.vonk/m.l.vonk.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marcel Vonk</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=PyTE1DIAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Hessel Posthuma</a>",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49247" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A course for physicists and mathematicians on the topological methods used in quantum field theory and elsewhere in modern physics. Main themes are gauge fields as connections on fiber bundles, characteristic classes, Dirac operators and index theorems, including their physics proofs.</p>" }],
+    },
+    "hydrodynamics": {
+      title: "Hydrodynamics",
+      professor: "<a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FE8TQeUAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Mazi Jalaal</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FLVIUUEAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Pedro Cosme</a>",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/48939" },
+        { label: "My homework notebooks", href: "https://github.com/alessiomartini/msc-hydrodynamics-homework" },
+        { label: "Group report on liquid fragmentation (unfinished draft)", href: "https://github.com/alessiomartini/msc-liquid-fragmentation-report" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The physics of fluid flow, built on the Navier–Stokes equation: basic and time-dependent solutions, diffusion, capillary effects, singularities, microswimmers, and non-Newtonian and active fluids, with experimental, theoretical and computational methods.</p>" }],
+    },
+    "quantum-field-theory-1-2": {
+      title: "Quantum Field Theory I & II",
+      professor: "Diego Hofman",
+      professorHref: "https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "QFT 1, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49553" },
+        { label: "QFT 2, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49554" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The first part introduces the quantization of free systems, in both the path-integral and canonical formalisms, classical field theory and Noether's theorem. The second adds interactions: representations of the Lorentz algebra, Feynman rules and tree-level scattering amplitudes.</p>" }],
+    },
+    "quantum-field-theory-3-advanced": {
+      title: "Quantum Field Theory III & Advanced",
+      professor: "Andrea Puhm",
+      professorHref: "https://scholar.google.com/citations?user=gZX3C2oAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "QFT 3, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49555" },
+        { label: "Advanced QFT, UvA catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/48755" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Quantum field theory beyond tree level: quantum electrodynamics, loop divergences, regularization and renormalization. The advanced course continues with path integrals, the Wilsonian renormalization group, conformal field theory and the breaking of symmetries.</p>" }],
+    },
+    "non-equilibrium-statistical-physics": {
+      title: "Non-equilibrium Statistical Physics",
+      professor: "Edan Lerner",
+      professorHref: "https://scholar.google.com/citations?user=fNQJKtUAAAAJ&hl=en",
+      meta: "University of Amsterdam · 2024–2025",
+      links: [
+        { label: "UvA course catalogue (2024–2025)", href: "https://coursecatalogue.uva.nl/en/courses/2024/1/49657" },
+        { label: "My notebooks", href: "https://github.com/alessiomartini/msc-non-equilibrium-statistical-mechanics" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Statistical problems out of equilibrium: Brownian motion and Langevin dynamics, the Fokker–Planck equation, linear response and fluctuation-dissipation relations, random walks, anomalous diffusion and extreme-value statistics, with a strong numerical component.</p>" }],
+    },
+    "algebraic-topology-1": {
+      title: "Algebraic Topology 1",
+      professor: "<a class=\"text-link\" href=\"https://research.vu.nl/en/persons/inbar-klang/\" target=\"_blank\" rel=\"noopener noreferrer\">Inbar Klang</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=JanZktsAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Lennart Meier</a>",
+      meta: "Mastermath · 2024–2025",
+      links: [
+        { label: "Mastermath course page (Fall 2024)", href: "https://elo.mastermath.nl/course/info.php?id=1071" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>An introduction to the basic tools of algebraic topology: homotopy groups, then homology and cohomology, which are harder to define but far easier to compute. They are used, for example, to show that two spaces are not homeomorphic.</p>" }],
+    },
+    "differential-geometry": {
+      title: "Differential Geometry",
+      professor: "Marius Crainic",
+      professorHref: "https://scholar.google.com/citations?user=HSmygYcAAAAJ&hl=en",
+      meta: "Mastermath · 2024–2025",
+      links: [
+        { label: "Mastermath course page (Fall 2024)", href: "https://elo.mastermath.nl/course/info.php?id=1073" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Vector bundles and principal bundles and their geometry (connections and curvature), with their role in describing structures on manifolds such as Riemannian metrics and foliations. The Lie group theory needed is introduced along the way.</p>" }],
+    },
+    "categories-and-modules": {
+      title: "Categories and Modules",
+      professor: "<a class=\"text-link\" href=\"https://www.math.leidenuniv.nl/~edix/\" target=\"_blank\" rel=\"noopener noreferrer\">Bas Edixhoven</a>, <a class=\"text-link\" href=\"https://davidholmes.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">David Holmes</a>, <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/rob-de-jeu/\" target=\"_blank\" rel=\"noopener noreferrer\">Rob de Jeu</a>, <a class=\"text-link\" href=\"https://staff.fnwi.uva.nl/a.l.kret/\" target=\"_blank\" rel=\"noopener noreferrer\">Arno Kret</a>, <a class=\"text-link\" href=\"https://www.math.ru.nl/~sagave/\" target=\"_blank\" rel=\"noopener noreferrer\">Steffen Sagave</a>",
+      meta: "Mastermath",
+      links: [
+        { label: "Mastermath course page", href: "https://elo.mastermath.nl/course/info.php?id=125" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A short intensive course on the language of categories and modules. Mastermath recommends it as background for other master's courses, among them Algebraic Topology.</p>" }],
     },
   },
 
@@ -285,13 +387,13 @@ const SITE = {
             { name: "Exploring artificial intelligence for (quantum) physics", courseHref: "course.html?id=exploring-ai-for-q-physics", professor: "Evert van Nieuwenburg", professorHref: "https://www.linkedin.com/in/evert-van-nieuwenburg/", place: "DRSTP" },
             { name: "Topological Order and Quantum Information", courseHref: "course.html?id=topological-order-and-quantum-information", professor: "Kareljan Schoutens", professorHref: "https://www.linkedin.com/in/kareljan-schoutens-39b30849/", place: "DRSTP" },
             { name: "Lattice Gauge Theory", courseHref: "course.html?id=lattice-gauge-theory", professor: "Jasper van Wezel", professorHref: "https://jvanwezel.com/", place: "DRSTP" },
-            "Categories and Modules — <a class=\"text-link\" href=\"https://www.math.leidenuniv.nl/~edix/\" target=\"_blank\" rel=\"noopener noreferrer\">Bas Edixhoven</a>, <a class=\"text-link\" href=\"https://davidholmes.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">David Holmes</a>, <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/rob-de-jeu/\" target=\"_blank\" rel=\"noopener noreferrer\">Rob de Jeu</a>, <a class=\"text-link\" href=\"https://staff.fnwi.uva.nl/a.l.kret/\" target=\"_blank\" rel=\"noopener noreferrer\">Arno Kret</a>, <a class=\"text-link\" href=\"https://www.math.ru.nl/~sagave/\" target=\"_blank\" rel=\"noopener noreferrer\">Steffen Sagave</a> (Mastermath)",
+            "<a class=\"text-link\" href=\"course.html?id=categories-and-modules\">Categories and Modules</a> — <a class=\"text-link\" href=\"https://www.math.leidenuniv.nl/~edix/\" target=\"_blank\" rel=\"noopener noreferrer\">Bas Edixhoven</a>, <a class=\"text-link\" href=\"https://davidholmes.nl/\" target=\"_blank\" rel=\"noopener noreferrer\">David Holmes</a>, <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/rob-de-jeu/\" target=\"_blank\" rel=\"noopener noreferrer\">Rob de Jeu</a>, <a class=\"text-link\" href=\"https://staff.fnwi.uva.nl/a.l.kret/\" target=\"_blank\" rel=\"noopener noreferrer\">Arno Kret</a>, <a class=\"text-link\" href=\"https://www.math.ru.nl/~sagave/\" target=\"_blank\" rel=\"noopener noreferrer\">Steffen Sagave</a> (Mastermath)",
           ],
         },
         {
           heading: "Between Bachelor's and Master's (2024)",
           items: [
-            { name: "Geometrical Anatomy of Theoretical Physics", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
+            { name: "Geometrical Anatomy of Theoretical Physics", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
             { name: "General Relativity", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
             { name: "Fisica Teorica 1", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
             { name: "Quantum Information Theory & Computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
@@ -317,15 +419,15 @@ const SITE = {
       years: "2024–2026",
       items: [
         "<strong>Master's Thesis</strong> — Non-invertible Symmetries in QFT and Gravity, supervised by <a class=\"text-link\" href=\"https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html\" target=\"_blank\" rel=\"noopener noreferrer\">Diego Hofman</a> (<a class=\"text-link\" href=\"https://github.com/alessiomartini/msc-thesis-non-invertible-symmetries\" target=\"_blank\" rel=\"noopener noreferrer\">repo</a>)",
-        { name: "Condensed Matter Theory Advanced", professor: "Vladimir Gritsev", professorHref: "https://scholar.google.com/citations?user=Xw_CHScAAAAJ&hl=en" },
-        { name: "String Theory I & II", professor: "Lorenz Eberhardt", professorHref: "https://scholar.google.com/citations?user=eL5X9zMAAAAJ&hl=en" },
-        "Topology in Physics — <a class=\"text-link\" href=\"https://www.uva.nl/en/profile/v/o/m.l.vonk/m.l.vonk.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marcel Vonk</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=PyTE1DIAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Hessel Posthuma</a>",
-        "Hydrodynamics — <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FE8TQeUAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Mazi Jalaal</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FLVIUUEAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Pedro Cosme</a>",
-        { name: "Quantum Field Theory III & Advanced", professor: "Andrea Puhm", professorHref: "https://scholar.google.com/citations?user=gZX3C2oAAAAJ&hl=en" },
-        { name: "Quantum Field Theory I & II", professor: "Diego Hofman", professorHref: "https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html" },
-        { name: "Non-equilibrium Statistical Physics", professor: "Edan Lerner", professorHref: "https://scholar.google.com/citations?user=fNQJKtUAAAAJ&hl=en" },
-        "Algebraic Topology 1 — <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/inbar-klang/\" target=\"_blank\" rel=\"noopener noreferrer\">Inbar Klang</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=JanZktsAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Lennart Meier</a> (Mastermath)",
-        { name: "Differential Geometry (Mastermath)", professor: "Marius Crainic", professorHref: "https://scholar.google.com/citations?user=HSmygYcAAAAJ&hl=en" },
+        { name: "Condensed Matter Theory Advanced", courseHref: "course.html?id=condensed-matter-theory-advanced", professor: "Vladimir Gritsev", professorHref: "https://scholar.google.com/citations?user=Xw_CHScAAAAJ&hl=en" },
+        { name: "String Theory I & II", courseHref: "course.html?id=string-theory", professor: "Lorenz Eberhardt", professorHref: "https://scholar.google.com/citations?user=eL5X9zMAAAAJ&hl=en" },
+        "<a class=\"text-link\" href=\"course.html?id=topology-in-physics\">Topology in Physics</a> — <a class=\"text-link\" href=\"https://www.uva.nl/en/profile/v/o/m.l.vonk/m.l.vonk.html\" target=\"_blank\" rel=\"noopener noreferrer\">Marcel Vonk</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=PyTE1DIAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Hessel Posthuma</a>",
+        "<a class=\"text-link\" href=\"course.html?id=hydrodynamics\">Hydrodynamics</a> — <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FE8TQeUAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Mazi Jalaal</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=FLVIUUEAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Pedro Cosme</a>",
+        { name: "Quantum Field Theory III & Advanced", courseHref: "course.html?id=quantum-field-theory-3-advanced", professor: "Andrea Puhm", professorHref: "https://scholar.google.com/citations?user=gZX3C2oAAAAJ&hl=en" },
+        { name: "Quantum Field Theory I & II", courseHref: "course.html?id=quantum-field-theory-1-2", professor: "Diego Hofman", professorHref: "https://www.uva.nl/en/profile/h/o/d.m.hofman/d.m.hofman.html" },
+        { name: "Non-equilibrium Statistical Physics", courseHref: "course.html?id=non-equilibrium-statistical-physics", professor: "Edan Lerner", professorHref: "https://scholar.google.com/citations?user=fNQJKtUAAAAJ&hl=en" },
+        "<a class=\"text-link\" href=\"course.html?id=algebraic-topology-1\">Algebraic Topology 1</a> — <a class=\"text-link\" href=\"https://research.vu.nl/en/persons/inbar-klang/\" target=\"_blank\" rel=\"noopener noreferrer\">Inbar Klang</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?user=JanZktsAAAAJ&hl=en\" target=\"_blank\" rel=\"noopener noreferrer\">Lennart Meier</a> (Mastermath)",
+        { name: "Differential Geometry (Mastermath)", courseHref: "course.html?id=differential-geometry", professor: "Marius Crainic", professorHref: "https://scholar.google.com/citations?user=HSmygYcAAAAJ&hl=en" },
       ],
     },
     {
