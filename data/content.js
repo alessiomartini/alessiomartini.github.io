@@ -402,6 +402,115 @@ const SITE = {
       ],
       sections: [{ heading: "About the course", body: "<p>Lectures at a school on entanglement and symmetries, giving an elementary introduction to generalized global symmetries: higher-form symmetries and their use in gauge theories, statistical mechanics, anomalies and magnetohydrodynamics.</p>" }],
     },
+    "quantum-mechanics": {
+      title: "Quantum Mechanics",
+      professor: "Carlo Oleari",
+      professorHref: "https://inspirehep.net/authors/994959",
+      meta: "University of Milano-Bicocca · 2022–2023",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43012" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The foundations of quantum mechanics: the Schrödinger equation and its probabilistic interpretation, the uncertainty principle, the harmonic oscillator and the hydrogen atom, angular momentum and spin, identical particles and perturbation theory.</p>" }],
+    },
+    "special-relativity": {
+      title: "Special Relativity",
+      professor: "Emanuele Re",
+      professorHref: "https://inspirehep.net/authors/1058529",
+      meta: "University of Milano-Bicocca · 2022–2023",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=42992" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Einstein's special relativity and the covariant formulation of dynamics and electromagnetism, followed by the relativistic Lagrangian formalism and classical scalar and vector field theory, the starting point for quantum field theory.</p>" }],
+    },
+    "nuclear-and-subnuclear-physics": {
+      title: "Nuclear and Subnuclear Physics",
+      professor: "<a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
+      meta: "University of Milano-Bicocca · 2022–2023",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43011" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>A modern introduction to elementary particles and nuclei: relativistic kinematics, particle detectors, symmetries, the electromagnetic, strong and weak interactions, nuclear models and radioactive decays.</p>" }],
+    },
+    "structure-of-matter": {
+      title: "Structure of Matter",
+      professor: "Francesco Montalenti",
+      professorHref: "https://lness.como.polimi.it/francescomontalenti.php",
+      meta: "University of Milano-Bicocca · 2022–2023",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43013" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Atoms, molecules and crystalline solids described with quantum and statistical mechanics: many-electron atoms and the periodic table, chemical bonding and molecular spectra, band theory, metals and semiconductors.</p>" }],
+    },
+    "geometry-3": {
+      title: "Geometry 3",
+      professor: "Alberto Della Vedova",
+      professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova",
+      meta: "University of Milano-Bicocca · 2022–2023",
+      links: [
+        { label: "e-learning course page (2022–2023)", href: "https://elearning.unimib.it/course/info.php?id=43071" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The fundamental group and covering spaces, then differentiable manifolds: tangent bundle, vector fields and their flows, differential forms, Stokes' theorem and de Rham cohomology.</p>" }],
+    },
+    "classical-mechanics": {
+      title: "Classical Mechanics",
+      professor: "Giampaolo Cristadoro",
+      professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en",
+      meta: "University of Milano-Bicocca · 2021–2022",
+      links: [
+        { label: "e-learning course page (2021–2022)", href: "https://elearning.unimib.it/course/info.php?id=36332" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Classical mechanics from Newton to Lagrange and Hamilton, together with the mathematics needed to use it: second-order differential equations, qualitative analysis of dynamical systems, stability and variational methods.</p>" }],
+    },
+    "electromagnetism": {
+      title: "Electromagnetism",
+      professor: "Tommaso Tabarelli de Fatis",
+      professorHref: "https://inspirehep.net/authors/1010312",
+      meta: "University of Milano-Bicocca · 2021–2022",
+      links: [
+        { label: "e-learning course page (2021–2022)", href: "https://elearning.unimib.it/course/info.php?id=36327" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Electrostatics and magnetostatics in vacuum and in matter, steady currents, electromagnetic induction, electromagnetic waves and optics. The page is that of the Fisica II course.</p>" }],
+    },
+    "mathematical-analysis-1": {
+      title: "Mathematical Analysis 1",
+      professor: "Simone Secchi",
+      professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ",
+      meta: "University of Milano-Bicocca · 2020–2021",
+      links: [
+        { label: "e-learning course page (2020–2021)", href: "https://elearning.unimib.it/course/info.php?id=29574" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Real and complex numbers and the calculus of functions of one real variable: limits, continuity, derivatives and integrals, then numerical sequences and series.</p>" }],
+    },
+    "linear-algebra-and-geometry": {
+      title: "Linear Algebra and Geometry",
+      professor: "Sonia Brivio",
+      professorHref: "https://en.unimib.it/sonia-brivio",
+      meta: "University of Milano-Bicocca · 2020–2021",
+      links: [
+        { label: "e-learning course page (2020–2021)", href: "https://elearning.unimib.it/course/info.php?id=29573" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>Vector spaces, linear systems and affine geometry, linear maps and matrices, diagonalization, scalar and Hermitian products and the spectral theorem.</p>" }],
+    },
+    "geometry-1": {
+      title: "Geometry 1",
+      professor: "Alberto Della Vedova",
+      professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova",
+      meta: "University of Milano-Bicocca · 2023–2024",
+      links: [
+        { label: "e-learning course page (2023–2024)", href: "https://elearning.unimib.it/course/info.php?id=49549" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The basics of general topology (metric and topological spaces, continuity, quotients, compactness, connectedness), with a look at the geometry of Euclidean and projective spaces.</p>" }],
+    },
+    "quantum-information-and-computing": {
+      title: "Quantum Information Theory & Computing",
+      professor: "Alberto Zaffaroni",
+      professorHref: "https://virgilio.mib.infn.it/~zaffaron/",
+      meta: "University of Milano-Bicocca · 2023–2024",
+      links: [
+        { label: "e-learning course page (2023–2024)", href: "https://elearning.unimib.it/course/info.php?id=52248" },
+      ],
+      sections: [{ heading: "About the course", body: "<p>The principles of quantum physics behind quantum computers and technologies: entanglement, Bell inequalities, qubits and their physical realizations, quantum circuits, elementary algorithms and error correction.</p>" }],
+    },
   },
 
   bio: {
@@ -499,13 +608,13 @@ const SITE = {
             { name: "Geometrical Anatomy of Theoretical Physics", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien", notesHref: "https://github.com/alessiomartini/lecture-notes-schuller-geometric-anatomy" },
             { name: "General Relativity", professor: "Frederic Schuller", professorHref: "https://people.utwente.nl/f.p.schuller?tab=education", place: "Wien" },
             { name: "Fisica Teorica 1", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
-            { name: "Quantum Information Theory & Computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
+            { name: "Quantum Information Theory & Computing", courseHref: "course.html?id=quantum-information-and-computing", professor: "Alberto Zaffaroni", professorHref: "https://virgilio.mib.infn.it/~zaffaron/", place: "UniMiB" },
           ],
         },
         {
           heading: "During the Bachelor's (2021–2024)",
           items: [
-            { name: "Geometry 1", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
+            { name: "Geometry 1", courseHref: "course.html?id=geometry-1", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
           ],
         },
         {
@@ -542,19 +651,19 @@ const SITE = {
           heading: "Third Year",
           items: [
             "<strong>Bachelor's Thesis</strong> — Anomalies in Quantum Mechanics, supervised by Noppadol Mekareeya (<a class=\"text-link\" href=\"https://github.com/alessiomartini/bsc-thesis-scale-anomaly-in-qm\" target=\"_blank\" rel=\"noopener noreferrer\">repo</a>)",
-            { name: "Quantum Mechanics", professor: "Carlo Oleari", professorHref: "https://inspirehep.net/authors/994959" },
-            { name: "Special Relativity", professor: "Emanuele Re", professorHref: "https://inspirehep.net/authors/1058529" },
-            "Nuclear and Subnuclear Physics — <a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
-            { name: "Structure of Matter", professor: "Francesco Montalenti", professorHref: "https://lness.como.polimi.it/francescomontalenti.php" },
-            { name: "Geometry 3", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
+            { name: "Quantum Mechanics", courseHref: "course.html?id=quantum-mechanics", professor: "Carlo Oleari", professorHref: "https://inspirehep.net/authors/994959" },
+            { name: "Special Relativity", courseHref: "course.html?id=special-relativity", professor: "Emanuele Re", professorHref: "https://inspirehep.net/authors/1058529" },
+            "<a class=\"text-link\" href=\"course.html?id=nuclear-and-subnuclear-physics\">Nuclear and Subnuclear Physics</a> — <a class=\"text-link\" href=\"https://www.dunescience.org/facesofdune/francesco-terranova/\" target=\"_blank\" rel=\"noopener noreferrer\">Francesco Terranova</a>, <a class=\"text-link\" href=\"https://scholar.google.com/citations?hl=en&user=hWsp_owAAAAJ\" target=\"_blank\" rel=\"noopener noreferrer\">Luca Gironi</a>",
+            { name: "Structure of Matter", courseHref: "course.html?id=structure-of-matter", professor: "Francesco Montalenti", professorHref: "https://lness.como.polimi.it/francescomontalenti.php" },
+            { name: "Geometry 3", courseHref: "course.html?id=geometry-3", professor: "Alberto Della Vedova", professorHref: "https://www.researchgate.net/profile/Alberto-Della-Vedova" },
             { name: "Computational Physics", courseHref: "course.html?id=computational-physics-lab", professor: "Michele Pepe", professorHref: "https://inspirehep.net/authors/993845" },
           ],
         },
         {
           heading: "Second Year",
           items: [
-            { name: "Classical Mechanics", professor: "Giampaolo Cristadoro", professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en" },
-            { name: "Electromagnetism", professor: "Tommaso Tabarelli de Fatis", professorHref: "https://inspirehep.net/authors/1010312" },
+            { name: "Classical Mechanics", courseHref: "course.html?id=classical-mechanics", professor: "Giampaolo Cristadoro", professorHref: "https://scholar.google.com/citations?user=-lNxulgAAAAJ&hl=en" },
+            { name: "Electromagnetism", courseHref: "course.html?id=electromagnetism", professor: "Tommaso Tabarelli de Fatis", professorHref: "https://inspirehep.net/authors/1010312" },
             { name: "Mathematical Methods for Physics", courseHref: "course.html?id=mathematical-methods-for-physics", professor: "Silvia Penati", professorHref: "https://scholar.google.com/citations?user=DRw8L7oAAAAJ&hl=en" },
             { name: "Physics Laboratory 2", courseHref: "course.html?id=physical-lab-2", professor: "Pietro Govoni", professorHref: "https://inspirehep.net/authors/1062192" },
           ],
@@ -562,8 +671,8 @@ const SITE = {
         {
           heading: "First Year",
           items: [
-            { name: "Mathematical Analysis 1", professor: "Simone Secchi", professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ" },
-            { name: "Linear Algebra and Geometry", professor: "Sonia Brivio", professorHref: "https://en.unimib.it/sonia-brivio" },
+            { name: "Mathematical Analysis 1", courseHref: "course.html?id=mathematical-analysis-1", professor: "Simone Secchi", professorHref: "https://scholar.google.com/citations?hl=en&user=KWW--qUAAAAJ" },
+            { name: "Linear Algebra and Geometry", courseHref: "course.html?id=linear-algebra-and-geometry", professor: "Sonia Brivio", professorHref: "https://en.unimib.it/sonia-brivio" },
             { name: "Physics Laboratory 1", courseHref: "course.html?id=physical-lab-1", professor: "Claudia Riccardi", professorHref: "https://scholar.google.com/citations?user=GJCUZC0AAAAJ&hl=en" },
             { name: "Laboratory of Computer Science", courseHref: "course.html?id=laboratory-of-computer-science", professor: "Federico Nati", professorHref: "https://federiconati.it/" },
           ],
